@@ -1,0 +1,1807 @@
+{
+  "race": "T",
+  "source": "20261219-194934-997164-Terran.SC2Replay",
+  "sha256": "9c17cb8a2264582638d8b6bf5ff28e8b5f1a52b0b1297e4a041b8e7ac3b33aec",
+  "observed_player_id": 0,
+  "disable_fog": false,
+  "version": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "opening": {
+    "t": 0.0,
+    "event": "start",
+    "home": [
+      114.5,
+      25.5
+    ],
+    "enemy_start": [
+      29.5,
+      134.5
+    ],
+    "scvs": 12,
+    "minerals": 50
+  },
+  "battle_loop": 3808,
+  "recorded_end_loop": 12692,
+  "records": [
+    {
+      "loop": 0,
+      "seconds": 0.0,
+      "player_id": 0,
+      "visible": {
+        "COMMANDCENTER": 1,
+        "SCV": 12
+      },
+      "count": 13,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false,
+      "camera": [
+        29.5,
+        134.5,
+        32
+      ]
+    },
+    {
+      "loop": 224,
+      "seconds": 10.0,
+      "player_id": 0,
+      "visible": {
+        "COMMANDCENTER": 1,
+        "SCV": 12
+      },
+      "count": 13,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 448,
+      "seconds": 20.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 13,
+        "COMMANDCENTER": 1,
+        "SUPPLYDEPOT": 1
+      },
+      "count": 15,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 672,
+      "seconds": 30.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 14,
+        "COMMANDCENTER": 1,
+        "SUPPLYDEPOT": 1
+      },
+      "count": 16,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 896,
+      "seconds": 40.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 15,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1120,
+      "seconds": 50.0,
+      "player_id": 0,
+      "visible": {
+        "BARRACKS": 1,
+        "SCV": 15,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 19,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1344,
+      "seconds": 60.0,
+      "player_id": 0,
+      "visible": {
+        "REFINERY": 1,
+        "SCV": 16,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 20,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1568,
+      "seconds": 70.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 16,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1,
+        "BARRACKS": 1,
+        "REFINERY": 1
+      },
+      "count": 20,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1792,
+      "seconds": 80.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 17,
+        "COMMANDCENTER": 2,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 1
+      },
+      "count": 22,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2016,
+      "seconds": 90.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 18,
+        "COMMANDCENTER": 2,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "SUPPLYDEPOT": 1,
+        "BARRACKS": 1
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2240,
+      "seconds": 100.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 19,
+        "COMMANDCENTER": 2,
+        "BARRACKS": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOT": 1,
+        "SUPPLYDEPOTLOWERED": 1
+      },
+      "count": 25,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2464,
+      "seconds": 110.0,
+      "player_id": 0,
+      "visible": {
+        "FACTORY": 1,
+        "SCV": 19,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 1,
+        "COMMANDCENTER": 2,
+        "REFINERY": 1
+      },
+      "count": 26,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2688,
+      "seconds": 120.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 19,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "FACTORY": 1,
+        "COMMANDCENTER": 2,
+        "BARRACKS": 2,
+        "MARINE": 1
+      },
+      "count": 28,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2912,
+      "seconds": 130.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 20,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 2,
+        "FACTORY": 1,
+        "SUPPLYDEPOT": 1,
+        "REFINERY": 1,
+        "MARINE": 1
+      },
+      "count": 30,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3136,
+      "seconds": 140.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 21,
+        "SUPPLYDEPOT": 1,
+        "MARINE": 2,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 2,
+        "SUPPLYDEPOTLOWERED": 2,
+        "REFINERY": 1,
+        "FACTORY": 1
+      },
+      "count": 32,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3360,
+      "seconds": 150.0,
+      "player_id": 0,
+      "visible": {
+        "BARRACKS": 2,
+        "SCV": 23,
+        "SUPPLYDEPOTLOWERED": 3,
+        "COMMANDCENTER": 2,
+        "MARINE": 2,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 1,
+        "FACTORY": 1
+      },
+      "count": 35,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 3584,
+      "seconds": 160.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 17,
+        "MARINE": 3,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "FACTORYTECHLAB": 1,
+        "COMMANDCENTER": 2,
+        "REFINERY": 1,
+        "FACTORY": 1
+      },
+      "count": 30,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 3,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 3808,
+      "seconds": 170.0,
+      "player_id": 0,
+      "visible": {
+        "MARINE": 3,
+        "SCV": 15,
+        "SUPPLYDEPOTLOWERED": 3,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 2,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 28,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 3,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false,
+      "camera": [
+        39,
+        130,
+        32
+      ]
+    },
+    {
+      "loop": 4032,
+      "seconds": 180.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 16,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 3,
+        "FACTORY": 1,
+        "COMMANDCENTER": 2,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 1,
+        "MARINE": 1
+      },
+      "count": 27,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 11,
+        "MARINE": 1,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 4256,
+      "seconds": 190.0,
+      "player_id": 0,
+      "visible": {
+        "HELLION": 1,
+        "SCV": 13,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 1
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "HELLION": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 4480,
+      "seconds": 200.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 14,
+        "COMMANDCENTER": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "REFINERY": 1,
+        "HELLION": 1
+      },
+      "count": 25,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 6,
+        "HELLION": 1,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 4704,
+      "seconds": 210.0,
+      "player_id": 0,
+      "visible": {
+        "SCV": 14,
+        "COMMANDCENTER": 2,
+        "FACTORYTECHLAB": 1,
+        "BARRACKS": 2,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 3
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 4,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 4932,
+      "seconds": 220.179,
+      "player_id": 0,
+      "visible": {
+        "SCV": 16,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 1
+      },
+      "count": 26,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 2
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5156,
+      "seconds": 230.179,
+      "player_id": 0,
+      "visible": {
+        "SCV": 17,
+        "SUPPLYDEPOTLOWERED": 3,
+        "SIEGETANK": 1,
+        "COMMANDCENTER": 2,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "BARRACKS": 2,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 28,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SIEGETANK": 1,
+        "SCV": 2,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5380,
+      "seconds": 240.179,
+      "player_id": 0,
+      "visible": {
+        "BARRACKS": 2,
+        "SCV": 19,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "COMMANDCENTER": 2,
+        "FACTORYTECHLAB": 1,
+        "MARINE": 1,
+        "SIEGETANK": 1
+      },
+      "count": 31,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SIEGETANK": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5604,
+      "seconds": 250.179,
+      "player_id": 0,
+      "visible": {
+        "SUPPLYDEPOTLOWERED": 3,
+        "SCV": 20,
+        "MARINE": 2,
+        "REFINERY": 2,
+        "COMMANDCENTER": 2,
+        "SIEGETANK": 1,
+        "BARRACKS": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 34,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5832,
+      "seconds": 260.357,
+      "player_id": 0,
+      "visible": {
+        "SCV": 20,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 2,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "ORBITALCOMMAND": 1,
+        "MARINE": 1,
+        "SIEGETANK": 1,
+        "MULE": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2
+      },
+      "count": 34,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 1,
+        "SIEGETANK": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6056,
+      "seconds": 270.357,
+      "player_id": 0,
+      "visible": {
+        "BARRACKS": 2,
+        "REFINERY": 2,
+        "FACTORYTECHLAB": 1,
+        "SCV": 20,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MARINE": 3,
+        "MULE": 1,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "ORBITALCOMMAND": 1,
+        "SIEGETANK": 1
+      },
+      "count": 36,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 6280,
+      "seconds": 280.357,
+      "player_id": 0,
+      "visible": {
+        "ORBITALCOMMAND": 1,
+        "SCV": 22,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MULE": 1,
+        "MARINE": 3,
+        "FACTORYTECHLAB": 1,
+        "BARRACKS": 2,
+        "REFINERY": 2,
+        "FACTORY": 1,
+        "SIEGETANK": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 38,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 6504,
+      "seconds": 290.357,
+      "player_id": 0,
+      "visible": {
+        "SCV": 24,
+        "FACTORY": 1,
+        "MARINE": 5,
+        "SUPPLYDEPOTLOWERED": 3,
+        "SIEGETANK": 1,
+        "COMMANDCENTER": 1,
+        "BARRACKS": 2,
+        "REFINERY": 2,
+        "ORBITALCOMMAND": 1,
+        "FACTORYTECHLAB": 1,
+        "MULE": 1
+      },
+      "count": 42,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6732,
+      "seconds": 300.536,
+      "player_id": 0,
+      "visible": {
+        "MARINE": 5,
+        "SCV": 25,
+        "ORBITALCOMMAND": 1,
+        "MULE": 1,
+        "SIEGETANK": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "REFINERY": 3,
+        "FACTORYTECHLAB": 1,
+        "COMMANDCENTER": 1,
+        "FACTORY": 1
+      },
+      "count": 44,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 6956,
+      "seconds": 310.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 27,
+        "MARINE": 7,
+        "MULE": 1,
+        "COMMANDCENTER": 1,
+        "BARRACKS": 3,
+        "ORBITALCOMMAND": 1,
+        "REFINERY": 4,
+        "FACTORYTECHLAB": 1,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "SIEGETANKSIEGED": 1,
+        "BARRACKSTECHLAB": 1
+      },
+      "count": 51,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 7180,
+      "seconds": 320.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 29,
+        "COMMANDCENTER": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 1,
+        "SIEGETANKSIEGED": 1,
+        "BARRACKSTECHLAB": 1,
+        "BARRACKS": 3,
+        "MARINE": 6,
+        "FACTORYTECHLAB": 1,
+        "REFINERY": 4,
+        "FACTORY": 1,
+        "MULE": 1
+      },
+      "count": 52,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7404,
+      "seconds": 330.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 28,
+        "BARRACKS": 3,
+        "FACTORYTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MULE": 1,
+        "MARINE": 5,
+        "REFINERY": 4,
+        "BARRACKSTECHLAB": 1,
+        "COMMANDCENTER": 1,
+        "SIEGETANK": 1,
+        "FACTORY": 1,
+        "ORBITALCOMMAND": 1,
+        "SUPPLYDEPOT": 1
+      },
+      "count": 51,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SIEGETANK": 1,
+        "MARINE": 1,
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7628,
+      "seconds": 340.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 32,
+        "FACTORY": 1,
+        "SIEGETANKSIEGED": 1,
+        "MARINE": 5,
+        "BARRACKS": 3,
+        "ORBITALCOMMAND": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "SUPPLYDEPOT": 1,
+        "MULE": 1,
+        "BARRACKSTECHLAB": 1,
+        "REFINERY": 4,
+        "FACTORYTECHLAB": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 55,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "SIEGETANKSIEGED": 1,
+        "MARINE": 5
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7852,
+      "seconds": 350.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 32,
+        "BARRACKSTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "MULE": 1,
+        "FACTORYTECHLAB": 1,
+        "STARPORT": 1,
+        "REFINERY": 4,
+        "ENGINEERINGBAY": 1,
+        "MARINE": 6,
+        "BARRACKS": 3,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "ORBITALCOMMAND": 1,
+        "SIEGETANK": 1
+      },
+      "count": 58,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8076,
+      "seconds": 360.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 32,
+        "BARRACKS": 3,
+        "SUPPLYDEPOTLOWERED": 4,
+        "MARINE": 7,
+        "REFINERY": 4,
+        "FACTORY": 1,
+        "COMMANDCENTER": 2,
+        "BARRACKSTECHLAB": 1,
+        "ORBITALCOMMAND": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORYTECHLAB": 1,
+        "STARPORT": 1,
+        "MULE": 1,
+        "SIEGETANKSIEGED": 1
+      },
+      "count": 60,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "MARINE": 1,
+        "ORBITALCOMMAND": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8300,
+      "seconds": 370.536,
+      "player_id": 0,
+      "visible": {
+        "ENGINEERINGBAY": 1,
+        "REFINERY": 4,
+        "SCV": 34,
+        "MARINE": 4,
+        "BARRACKSTECHLAB": 2,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKS": 3,
+        "COMMANDCENTER": 2,
+        "ORBITALCOMMAND": 1,
+        "STARPORT": 1,
+        "SIEGETANK": 1,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "MULE": 1
+      },
+      "count": 60,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "MARINE": 4,
+        "SIEGETANK": 1,
+        "BARRACKSTECHLAB": 2,
+        "BARRACKS": 2
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8524,
+      "seconds": 380.536,
+      "player_id": 0,
+      "visible": {
+        "BARRACKSTECHLAB": 2,
+        "SCV": 35,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKS": 4,
+        "SIEGETANKSIEGED": 1,
+        "REFINERY": 4,
+        "MARINE": 2,
+        "MISSILETURRET": 2,
+        "COMMANDCENTER": 2,
+        "FACTORYTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "MULE": 1,
+        "FACTORY": 1,
+        "ORBITALCOMMAND": 1,
+        "STARPORT": 1
+      },
+      "count": 62,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SIEGETANKSIEGED": 1,
+        "SCV": 1,
+        "MARINE": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8748,
+      "seconds": 390.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 35,
+        "MISSILETURRET": 2,
+        "COMMANDCENTER": 2,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKS": 4,
+        "REFINERY": 4,
+        "STARPORT": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORY": 1,
+        "BARRACKSTECHLAB": 2,
+        "MARINE": 1,
+        "MULE": 1,
+        "ORBITALCOMMAND": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 60,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 3,
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 2,
+        "ORBITALCOMMAND": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8972,
+      "seconds": 400.536,
+      "player_id": 0,
+      "visible": {
+        "REFINERY": 4,
+        "BARRACKSTECHLAB": 2,
+        "SCV": 34,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKS": 4,
+        "COMMANDCENTER": 1,
+        "ENGINEERINGBAY": 1,
+        "ORBITALCOMMAND": 2,
+        "MARAUDER": 1,
+        "FACTORY": 1,
+        "MISSILETURRET": 2,
+        "MULE": 2,
+        "BARRACKSREACTOR": 1,
+        "STARPORT": 1,
+        "MARINE": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 62,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 3,
+        "MARAUDER": 1,
+        "BARRACKSTECHLAB": 2,
+        "BARRACKS": 3,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9196,
+      "seconds": 410.536,
+      "player_id": 0,
+      "visible": {
+        "ORBITALCOMMAND": 2,
+        "BARRACKSREACTOR": 1,
+        "SCV": 32,
+        "MEDIVAC": 1,
+        "REFINERY": 4,
+        "SUPPLYDEPOTLOWERED": 4,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "BARRACKS": 4,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "MISSILETURRET": 3,
+        "FACTORYTECHLAB": 1,
+        "MULE": 1,
+        "BARRACKSTECHLAB": 1,
+        "STARPORT": 1
+      },
+      "count": 59,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 7,
+        "ORBITALCOMMAND": 2,
+        "BARRACKSREACTOR": 1,
+        "BARRACKS": 4,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKSTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9420,
+      "seconds": 420.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 23,
+        "ORBITALCOMMAND": 2,
+        "SUPPLYDEPOTLOWERED": 4,
+        "MEDIVAC": 1,
+        "FACTORYTECHLAB": 1,
+        "FACTORY": 1,
+        "MULE": 1,
+        "BARRACKS": 4,
+        "MISSILETURRET": 3,
+        "REFINERY": 4,
+        "COMMANDCENTER": 1,
+        "STARPORTTECHLAB": 1,
+        "BARRACKSTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "BARRACKSREACTOR": 1,
+        "STARPORT": 1
+      },
+      "count": 50,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 4,
+        "MEDIVAC": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORYTECHLAB": 1,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 4,
+        "BARRACKSTECHLAB": 1,
+        "BARRACKSREACTOR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9644,
+      "seconds": 430.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 22,
+        "FACTORY": 1,
+        "REFINERY": 4,
+        "MULE": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "MISSILETURRET": 3,
+        "ORBITALCOMMAND": 2,
+        "ENGINEERINGBAY": 1,
+        "BARRACKS": 4,
+        "BARRACKSREACTOR": 1,
+        "COMMANDCENTER": 1,
+        "STARPORTTECHLAB": 1,
+        "STARPORT": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 47,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 20,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "BARRACKS": 4,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9868,
+      "seconds": 440.536,
+      "player_id": 0,
+      "visible": {
+        "STARPORT": 1,
+        "SCV": 15,
+        "SUPPLYDEPOTLOWERED": 4,
+        "COMMANDCENTER": 1,
+        "MISSILETURRET": 3,
+        "REFINERY": 4,
+        "BARRACKSREACTOR": 1,
+        "ORBITALCOMMAND": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORY": 1,
+        "MULE": 1,
+        "BARRACKS": 3,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 39,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 6,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKSREACTOR": 1,
+        "REFINERY": 2,
+        "ORBITALCOMMAND": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORY": 1,
+        "BARRACKS": 3,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 10092,
+      "seconds": 450.536,
+      "player_id": 0,
+      "visible": {
+        "REFINERY": 4,
+        "SCV": 8,
+        "COMMANDCENTER": 1,
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "MISSILETURRET": 3,
+        "STARPORT": 1,
+        "ORBITALCOMMAND": 2,
+        "BARRACKS": 2,
+        "ENGINEERINGBAY": 1,
+        "MULE": 1
+      },
+      "count": 29,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 4,
+        "MULE": 1,
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "STARPORT": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "BARRACKS": 2,
+        "ENGINEERINGBAY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 10316,
+      "seconds": 460.536,
+      "player_id": 0,
+      "visible": {
+        "FACTORY": 1,
+        "SCV": 9,
+        "REFINERY": 4,
+        "STARPORTTECHLAB": 1,
+        "MISSILETURRET": 3,
+        "ORBITALCOMMAND": 2,
+        "COMMANDCENTER": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "VIKINGASSAULT": 1,
+        "MULE": 1,
+        "BARRACKS": 2
+      },
+      "count": 30,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "VIKINGASSAULT": 1,
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "ENGINEERINGBAY": 1,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 10540,
+      "seconds": 470.536,
+      "player_id": 0,
+      "visible": {
+        "SUPPLYDEPOTLOWERED": 3,
+        "SCV": 6,
+        "REFINERY": 4,
+        "BARRACKS": 1,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORY": 1,
+        "STARPORT": 1,
+        "COMMANDCENTER": 1,
+        "MISSILETURRET": 3
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 1,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORY": 1,
+        "STARPORT": 1,
+        "REFINERY": 2
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 10764,
+      "seconds": 480.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 7,
+        "MISSILETURRET": 3,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 4,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "STARPORT": 1,
+        "BARRACKS": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 2,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 10988,
+      "seconds": 490.536,
+      "player_id": 0,
+      "visible": {
+        "COMMANDCENTER": 1,
+        "MISSILETURRET": 3,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "SCV": 9,
+        "ORBITALCOMMAND": 1,
+        "REFINERY": 3,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MISSILETURRET": 1,
+        "ORBITALCOMMAND": 1,
+        "REFINERY": 1,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 11212,
+      "seconds": 500.536,
+      "player_id": 0,
+      "visible": {
+        "STARPORT": 1,
+        "REFINERY": 3,
+        "SCV": 8,
+        "SUPPLYDEPOTLOWERED": 1,
+        "MISSILETURRET": 2,
+        "RAVEN": 1,
+        "BARRACKS": 1,
+        "COMMANDCENTER": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1
+      },
+      "count": 20,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 6,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 11436,
+      "seconds": 510.536,
+      "player_id": 0,
+      "visible": {
+        "COMMANDCENTER": 1,
+        "SCV": 6,
+        "STARPORT": 1,
+        "MISSILETURRET": 2,
+        "REFINERY": 2,
+        "RAVEN": 1,
+        "ENGINEERINGBAY": 1
+      },
+      "count": 14,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 4,
+        "STARPORT": 1,
+        "ENGINEERINGBAY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 11660,
+      "seconds": 520.536,
+      "player_id": 0,
+      "visible": {
+        "SUPPLYDEPOT": 1,
+        "SCV": 2,
+        "REFINERY": 2,
+        "RAVEN": 1,
+        "MISSILETURRET": 2,
+        "COMMANDCENTER": 1
+      },
+      "count": 9,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 11884,
+      "seconds": 530.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 2,
+        "REFINERY": 2,
+        "RAVEN": 1,
+        "MISSILETURRET": 1,
+        "SUPPLYDEPOT": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 8,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "REFINERY": 2,
+        "MISSILETURRET": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 12108,
+      "seconds": 540.536,
+      "player_id": 0,
+      "visible": {
+        "RAVEN": 1,
+        "SCV": 3,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1,
+        "REFINERY": 1
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "REFINERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 12332,
+      "seconds": 550.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 4,
+        "RAVEN": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "SCV": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 12556,
+      "seconds": 560.536,
+      "player_id": 0,
+      "visible": {
+        "SCV": 2,
+        "RAVEN": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "RAVEN": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 12692,
+      "seconds": 566.607,
+      "player_id": 0,
+      "visible": {
+        "SCV": 4
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "same_grid_as_live_final": false
+    }
+  ],
+  "matching_samples": 0,
+  "logged_samples": 57
+}

@@ -1,0 +1,748 @@
+[
+  {
+    "file": "20261219-194424-017809-Protoss.SC2Replay",
+    "sha256": "ee85e3f686574fb360e380d16e36c1ba4ad98f85f9f99d8b450dcd567dbaa18d",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 0,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 0,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 7,
+      "Marauder": 5,
+      "Marine": 102,
+      "Medivac": 3,
+      "SCV": 25
+    }
+  },
+  {
+    "file": "20261219-194542-852074-Protoss.SC2Replay",
+    "sha256": "bc31e01ec60e3a4f26b71bcd001959f05d2a016cba3bd781a197b7fa0da8e132",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 9,
+      "Marauder": 8,
+      "Marine": 110,
+      "Medivac": 8,
+      "SCV": 25
+    }
+  },
+  {
+    "file": "20261219-194632-933878-Terran.SC2Replay",
+    "sha256": "75863779f1aa4d6573ed6d7ea2b1176435ae2936824ce75ae987ec00df96e9c4",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 9,
+      "Marauder": 8,
+      "Marine": 111,
+      "Medivac": 6,
+      "SCV": 26
+    }
+  },
+  {
+    "file": "20261219-194657-566146-Protoss.SC2Replay",
+    "sha256": "c53a6a05f31a5bfaf8a37a6e2547c548085d2b0e1d806a95c7a662bfdbbd3d47",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 8,
+      "Marauder": 7,
+      "Marine": 80,
+      "Medivac": 8,
+      "SCV": 25
+    }
+  },
+  {
+    "file": "20261219-194724-381936-Zerg.SC2Replay",
+    "sha256": "e1da7f0bc6bb6c1ccddac05f35427eb7e9eee0c94bf7ab2fe1e91919b4e7c6c7",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Zerg",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "ChangelingMarineShield": 6,
+      "CommandCenter": 1,
+      "MULE": 9,
+      "Marauder": 20,
+      "Marine": 98,
+      "SCV": 26
+    }
+  },
+  {
+    "file": "20261219-194748-397246-Protoss.SC2Replay",
+    "sha256": "65f3172c4a6cb081690d3922436a35df1b7605d4effb7d93568b4b9523d234da",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 3,
+      "Marauder": 1,
+      "Marine": 44,
+      "SCV": 24
+    }
+  },
+  {
+    "file": "20261219-194811-569882-Terran.SC2Replay",
+    "sha256": "edd86de0f00ea046645c46ed1c1bb71c0a94af3f87a3e1244a53b96124aadd96",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 3,
+      "Marine": 26,
+      "SCV": 24
+    }
+  },
+  {
+    "file": "20261219-194911-694812-Zerg.SC2Replay",
+    "sha256": "380f80363253d14447f153cb1d9b9a8a4f926f9bae8a9224d01b54b8858ef33d",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Zerg",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 2,
+      "Marine": 15,
+      "SCV": 20
+    }
+  },
+  {
+    "file": "20261219-194934-997164-Terran.SC2Replay",
+    "sha256": "9c17cb8a2264582638d8b6bf5ff28e8b5f1a52b0b1297e4a041b8e7ac3b33aec",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 5,
+      "Marauder": 1,
+      "Marine": 74,
+      "Medivac": 5,
+      "SCV": 24
+    }
+  },
+  {
+    "file": "20261219-195006-005874-Protoss.SC2Replay",
+    "sha256": "9aa0f1df254ed21cbf8c75c480836e858542c12150c210cff3349fc95f92b26f",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 8,
+      "Marauder": 5,
+      "Marine": 87,
+      "Medivac": 9,
+      "SCV": 25
+    }
+  },
+  {
+    "file": "20261219-195014-787865-Zerg.SC2Replay",
+    "sha256": "b49ee3fb8d36512c05a00fb9ff7cf039d83d295e7685137efabf9b5f85cdc50d",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Zerg",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "ChangelingMarineShield": 5,
+      "CommandCenter": 1,
+      "MULE": 8,
+      "Marauder": 9,
+      "Marine": 82,
+      "Medivac": 5,
+      "SCV": 26
+    }
+  },
+  {
+    "file": "20261219-195045-212427-Protoss.SC2Replay",
+    "sha256": "bcf2a560d84e8aea161cf9d09985ac7ad82406489380168753d133a939bbc348",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 3,
+      "Marauder": 1,
+      "Marine": 28,
+      "Medivac": 1,
+      "SCV": 24
+    }
+  },
+  {
+    "file": "20261219-195116-692132-Zerg.SC2Replay",
+    "sha256": "83862a8fe30ac6474e1c5e78b8bcfe28629ecd7cb206840f3828d0183c0cd05e",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Zerg",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 3,
+      "Marauder": 1,
+      "Marine": 32,
+      "Medivac": 1,
+      "SCV": 25
+    }
+  },
+  {
+    "file": "20261219-195204-481714-Protoss.SC2Replay",
+    "sha256": "6f5bac10cd58bb367b5d35e33852fa161bd26840b137e8fc2673fb4ac5b5e0d9",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Protoss",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 3,
+      "Marauder": 2,
+      "Marine": 31,
+      "Medivac": 2,
+      "SCV": 24
+    }
+  },
+  {
+    "file": "20261219-195234-881931-Zerg.SC2Replay",
+    "sha256": "4b67d6b2f1a28709da788849ea08883d0f18bcc8aa81fc5a36d0f85d1f5a3375",
+    "GameVersion": "5.0.17.98745",
+    "Title": "Bel'Shir Vestige LE (Void)",
+    "MapName": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "m_isRealtimeMode": false,
+    "m_fog": 0,
+    "m_clientDebugFlags": 0,
+    "attributes_bytes": 0,
+    "details_players": [
+      {
+        "m_name": "Astra MMM",
+        "m_race": "Terran",
+        "m_handicap": 100,
+        "m_result": 1,
+        "m_observe": 0
+      },
+      {
+        "m_name": "Cheater 1 (Insane)",
+        "m_race": "Zerg",
+        "m_handicap": 100,
+        "m_result": 2,
+        "m_observe": 0
+      }
+    ],
+    "tracker_P1_UnitBorn": {
+      "BeaconArmy": 1,
+      "BeaconAttack": 1,
+      "BeaconAuto": 1,
+      "BeaconClaim": 1,
+      "BeaconCustom1": 1,
+      "BeaconCustom2": 1,
+      "BeaconCustom3": 1,
+      "BeaconCustom4": 1,
+      "BeaconDefend": 1,
+      "BeaconDetect": 1,
+      "BeaconExpand": 1,
+      "BeaconHarass": 1,
+      "BeaconIdle": 1,
+      "BeaconRally": 1,
+      "BeaconScout": 1,
+      "CommandCenter": 1,
+      "MULE": 4,
+      "Marauder": 3,
+      "Marine": 36,
+      "Medivac": 3,
+      "SCV": 24
+    }
+  }
+]

@@ -1,0 +1,190 @@
+{
+  "client": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "create": {
+    "local_map": {
+      "map_path": "D:\\AI\\codex沙箱\\work\\sc2-mmm-challenge\\maps\\BelShirVestigeLE.SC2Map"
+    },
+    "player_setup": [
+      {
+        "type": "Participant"
+      },
+      {
+        "type": "Computer",
+        "race": "Zerg",
+        "difficulty": "CheatInsane",
+        "ai_build": "RandomBuild"
+      }
+    ],
+    "disable_fog": false,
+    "random_seed": 1973810295,
+    "realtime": false
+  },
+  "join": {
+    "race": "Terran",
+    "options": {
+      "raw": true,
+      "score": true,
+      "show_cloaked": false,
+      "raw_affects_selection": false,
+      "show_burrowed_shadows": false
+    },
+    "player_name": "Astra MMM"
+  },
+  "profile": "proxy3",
+  "game_step": 4,
+  "result": "Defeat",
+  "game_info": {
+    "map": "Bel'Shir Vestige LE (Void)",
+    "mods": [
+      "Mods/Core.SC2Mod",
+      "Mods/Liberty.SC2Mod",
+      "Mods/Swarm.SC2Mod",
+      "Mods/Void.SC2Mod",
+      "Mods/VoidMulti.SC2Mod"
+    ],
+    "players": [
+      {
+        "player_id": 1,
+        "type": "Participant",
+        "race_requested": "Terran",
+        "race_actual": "Terran"
+      },
+      {
+        "player_id": 2,
+        "type": "Computer",
+        "race_requested": "Zerg",
+        "difficulty": "CheatInsane"
+      }
+    ],
+    "player": 1
+  },
+  "player_result": [
+    {
+      "player_id": 1,
+      "result": "Defeat"
+    },
+    {
+      "player_id": 2,
+      "result": "Victory"
+    }
+  ],
+  "elapsed_real_seconds": 15.53,
+  "loop_last": 8588,
+  "game_seconds_last": 383.39,
+  "born": {
+    "COMMANDCENTER": 1,
+    "SCV": 20,
+    "SUPPLYDEPOT": 3,
+    "BARRACKS": 4,
+    "REFINERY": 2,
+    "MARINE": 15,
+    "FACTORY": 2,
+    "BARRACKSTECHLAB": 3,
+    "MULE": 2,
+    "STARPORT": 1
+  },
+  "first_seen_seconds": {
+    "COMMANDCENTER": 0.0,
+    "SCV": 0.0,
+    "SUPPLYDEPOT": 20.0,
+    "BARRACKS": 41.8,
+    "REFINERY": 103.6,
+    "MARINE": 108.2,
+    "FACTORY": 191.4,
+    "BARRACKSTECHLAB": 194.8,
+    "MULE": 198.9,
+    "STARPORT": 246.1
+  },
+  "actions": {
+    "focus_fire": 222,
+    "spread_marine": 81,
+    "kite": 413
+  },
+  "upgrades_seconds": {},
+  "max_visible_by_type": {
+    "HATCHERY": 1,
+    "ZERGLING": 24,
+    "DRONE": 2,
+    "OVERLORD": 2,
+    "SPAWNINGPOOL": 1,
+    "BANELINGNEST": 1,
+    "QUEEN": 1,
+    "BANELING": 7,
+    "BANELINGCOCOON": 2,
+    "ROACH": 6
+  },
+  "command_failures": {},
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start",
+      "home": [
+        29.5,
+        134.5
+      ],
+      "enemy_start": [
+        114.5,
+        25.5
+      ],
+      "scvs": 12,
+      "minerals": 50
+    },
+    {
+      "t": 143.9,
+      "event": "move_out",
+      "marines": 5,
+      "marauders": 0,
+      "medivacs": 0
+    }
+  ],
+  "replay": "20261219-194911-694812-Zerg.SC2Replay",
+  "replay_sha256": "380f80363253d14447f153cb1d9b9a8a4f926f9bae8a9224d01b54b8858ef33d",
+  "replay_info": {
+    "map_name": "Bel'Shir Vestige LE (Void)",
+    "local_map_path": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "player_info": [
+      {
+        "player_info": {
+          "player_id": 1,
+          "type": "Participant",
+          "race_requested": "Terran",
+          "race_actual": "Terran",
+          "player_name": "Astra MMM"
+        },
+        "player_result": {
+          "player_id": 1,
+          "result": "Defeat"
+        },
+        "player_apm": 599
+      },
+      {
+        "player_info": {
+          "player_id": 2,
+          "type": "Computer",
+          "race_requested": "Zerg",
+          "race_actual": "Zerg",
+          "difficulty": "CheatInsane",
+          "player_name": "Cheater 1 (Insane)",
+          "ai_build": "RandomBuild"
+        },
+        "player_result": {
+          "player_id": 2,
+          "result": "Victory"
+        },
+        "player_apm": 174
+      }
+    ],
+    "game_duration_loops": 8596,
+    "game_duration_seconds": 383.7768,
+    "game_version": "5.0.17.98745",
+    "data_build": 98745,
+    "base_build": 98745,
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6"
+  }
+}

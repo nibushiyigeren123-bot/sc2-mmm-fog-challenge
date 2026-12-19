@@ -1,0 +1,1271 @@
+{
+  "race": "Z",
+  "source": "20261219-195234-881931-Zerg.SC2Replay",
+  "sha256": "4b67d6b2f1a28709da788849ea08883d0f18bcc8aa81fc5a36d0f85d1f5a3375",
+  "observed_player_id": 0,
+  "disable_fog": false,
+  "version": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "opening": {
+    "t": 0.0,
+    "event": "start",
+    "home": [
+      114.5,
+      25.5
+    ],
+    "enemy_start": [
+      29.5,
+      134.5
+    ],
+    "scvs": 12,
+    "minerals": 50
+  },
+  "battle_loop": 4928,
+  "recorded_end_loop": 9344,
+  "records": [
+    {
+      "loop": 0,
+      "seconds": 0.0,
+      "player_id": 0,
+      "visible": {
+        "HATCHERY": 1,
+        "LARVA": 3,
+        "DRONE": 12,
+        "OVERLORD": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false,
+      "camera": [
+        29.5,
+        134.5,
+        32
+      ]
+    },
+    {
+      "loop": 224,
+      "seconds": 10.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 12,
+        "LARVA": 2,
+        "EGG": 1,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 448,
+      "seconds": 20.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 13,
+        "OVERLORD": 1,
+        "HATCHERY": 1,
+        "EGG": 2,
+        "LARVA": 1
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 672,
+      "seconds": 30.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 14,
+        "OVERLORD": 2,
+        "HATCHERY": 1,
+        "LARVA": 1,
+        "EGG": 1
+      },
+      "count": 19,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 896,
+      "seconds": 40.0,
+      "player_id": 0,
+      "visible": {
+        "EGG": 3,
+        "DRONE": 14,
+        "OVERLORD": 2,
+        "HATCHERY": 1
+      },
+      "count": 20,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1120,
+      "seconds": 50.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 16,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1,
+        "EGG": 1,
+        "HATCHERY": 1
+      },
+      "count": 21,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1344,
+      "seconds": 60.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 17,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1,
+        "LARVA": 1,
+        "HATCHERY": 1
+      },
+      "count": 22,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1568,
+      "seconds": 70.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 14,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1,
+        "EGG": 2,
+        "HATCHERY": 2,
+        "EXTRACTOR": 2
+      },
+      "count": 23,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 1792,
+      "seconds": 80.0,
+      "player_id": 0,
+      "visible": {
+        "OVERLORD": 2,
+        "DRONE": 15,
+        "EGG": 2,
+        "SPAWNINGPOOL": 1,
+        "HATCHERY": 2,
+        "EXTRACTOR": 2
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2016,
+      "seconds": 90.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 16,
+        "EXTRACTOR": 2,
+        "EGG": 1,
+        "HATCHERY": 2,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2240,
+      "seconds": 100.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 16,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1,
+        "EGG": 1,
+        "OVERLORD": 2,
+        "HATCHERY": 2
+      },
+      "count": 24,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2464,
+      "seconds": 110.0,
+      "player_id": 0,
+      "visible": {
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 2,
+        "DRONE": 17,
+        "HATCHERY": 2,
+        "EGG": 1,
+        "OVERLORD": 2
+      },
+      "count": 25,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2688,
+      "seconds": 120.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 17,
+        "EGG": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 2,
+        "HATCHERY": 2,
+        "OVERLORD": 2
+      },
+      "count": 26,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 2912,
+      "seconds": 130.0,
+      "player_id": 0,
+      "visible": {
+        "EXTRACTOR": 2,
+        "DRONE": 17,
+        "SPAWNINGPOOL": 1,
+        "EGG": 2,
+        "HATCHERY": 2,
+        "OVERLORD": 3
+      },
+      "count": 27,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3136,
+      "seconds": 140.0,
+      "player_id": 0,
+      "visible": {
+        "OVERLORD": 3,
+        "EXTRACTOR": 2,
+        "DRONE": 17,
+        "ZERGLING": 2,
+        "HATCHERY": 2,
+        "EGG": 2,
+        "QUEEN": 1,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 30,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3360,
+      "seconds": 150.0,
+      "player_id": 0,
+      "visible": {
+        "HATCHERY": 2,
+        "DRONE": 18,
+        "EGG": 2,
+        "OVERLORD": 3,
+        "ZERGLING": 2,
+        "QUEEN": 1,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 32,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3584,
+      "seconds": 160.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 20,
+        "EGG": 2,
+        "OVERLORD": 3,
+        "HATCHERY": 2,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1,
+        "QUEEN": 1,
+        "ZERGLING": 2,
+        "ROACHWARREN": 1
+      },
+      "count": 34,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 3808,
+      "seconds": 170.0,
+      "player_id": 0,
+      "visible": {
+        "OVERLORD": 3,
+        "EGG": 2,
+        "DRONE": 22,
+        "ZERGLING": 2,
+        "ROACHWARREN": 1,
+        "HATCHERY": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 2,
+        "QUEEN": 2
+      },
+      "count": 37,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 4032,
+      "seconds": 180.0,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 23,
+        "EGG": 4,
+        "HATCHERY": 2,
+        "QUEEN": 2,
+        "ZERGLING": 2,
+        "OVERLORD": 3,
+        "LARVA": 1,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 41,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 4256,
+      "seconds": 190.0,
+      "player_id": 0,
+      "visible": {
+        "HATCHERY": 2,
+        "QUEEN": 2,
+        "DRONE": 23,
+        "OVERLORD": 3,
+        "EGG": 5,
+        "ZERGLING": 6,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1,
+        "LARVA": 1
+      },
+      "count": 46,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 4480,
+      "seconds": 200.0,
+      "player_id": 0,
+      "visible": {
+        "EXTRACTOR": 2,
+        "OVERLORD": 4,
+        "HATCHERY": 2,
+        "DRONE": 25,
+        "ZERGLING": 6,
+        "ROACHWARREN": 1,
+        "QUEEN": 2,
+        "EGG": 5,
+        "SPAWNINGPOOL": 1,
+        "LARVA": 1
+      },
+      "count": 49,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 4704,
+      "seconds": 210.0,
+      "player_id": 0,
+      "visible": {
+        "OVERLORD": 6,
+        "EGG": 9,
+        "DRONE": 25,
+        "QUEEN": 2,
+        "EXTRACTOR": 2,
+        "ROACH": 1,
+        "ZERGLING": 6,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "HATCHERY": 2
+      },
+      "count": 55,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {},
+      "same_as_live": false
+    },
+    {
+      "loop": 4928,
+      "seconds": 220.0,
+      "player_id": 0,
+      "visible": {
+        "ROACH": 4,
+        "OVERLORD": 6,
+        "HATCHERY": 2,
+        "ZERGLING": 9,
+        "EGG": 6,
+        "DRONE": 25,
+        "EXTRACTOR": 2,
+        "QUEEN": 1,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 57,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "ROACH": 2,
+        "ZERGLING": 5,
+        "OVERLORD": 1
+      },
+      "same_as_live": false,
+      "camera": [
+        64,
+        123,
+        32
+      ]
+    },
+    {
+      "loop": 5153,
+      "seconds": 230.045,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 28,
+        "QUEEN": 1,
+        "EGG": 4,
+        "ZERGLING": 2,
+        "OVERLORD": 6,
+        "EXTRACTOR": 2,
+        "ROACHWARREN": 1,
+        "HATCHERY": 2,
+        "ROACH": 2,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 49,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "ROACH": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5384,
+      "seconds": 240.357,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 29,
+        "LAIR": 1,
+        "EGG": 9,
+        "SPAWNINGPOOL": 1,
+        "QUEEN": 1,
+        "ROACHWARREN": 1,
+        "OVERLORD": 6,
+        "EXTRACTOR": 2,
+        "ROACH": 1,
+        "HATCHERY": 1
+      },
+      "count": 52,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "EGG": 4,
+        "OVERLORD": 2,
+        "HATCHERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5610,
+      "seconds": 250.446,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 27,
+        "ROACH": 2,
+        "ZERGLING": 6,
+        "INFESTATIONPIT": 1,
+        "HATCHERY": 1,
+        "SPAWNINGPOOL": 1,
+        "LAIR": 1,
+        "ROACHWARREN": 1,
+        "QUEEN": 1,
+        "EGG": 6,
+        "OVERLORD": 4,
+        "EXTRACTOR": 2
+      },
+      "count": 53,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 4,
+        "EGG": 4,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 5834,
+      "seconds": 260.446,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 27,
+        "ROACH": 4,
+        "HATCHERY": 1,
+        "ZERGLING": 6,
+        "LAIR": 1,
+        "EGG": 3,
+        "OVERLORD": 4,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "QUEEN": 1,
+        "INFESTATIONPIT": 1
+      },
+      "count": 52,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "EGG": 2,
+        "DRONE": 1,
+        "ROACH": 1,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6059,
+      "seconds": 270.491,
+      "player_id": 0,
+      "visible": {
+        "ROACHWARREN": 1,
+        "EGG": 3,
+        "DRONE": 27,
+        "LARVA": 2,
+        "SPAWNINGPOOL": 1,
+        "LAIR": 1,
+        "ROACH": 3,
+        "OVERLORD": 5,
+        "EXTRACTOR": 2,
+        "HATCHERY": 1,
+        "INFESTATIONPIT": 1,
+        "QUEEN": 1
+      },
+      "count": 48,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "LARVA": 1,
+        "ROACH": 3,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6286,
+      "seconds": 280.625,
+      "player_id": 0,
+      "visible": {
+        "EXTRACTOR": 2,
+        "DRONE": 26,
+        "LARVA": 2,
+        "OVERLORD": 4,
+        "EGG": 5,
+        "SPAWNINGPOOL": 1,
+        "ROACH": 2,
+        "INFESTATIONPIT": 1,
+        "HATCHERY": 1,
+        "LAIR": 1,
+        "QUEEN": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 47,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "EGG": 1,
+        "LARVA": 1,
+        "DRONE": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6510,
+      "seconds": 290.625,
+      "player_id": 0,
+      "visible": {
+        "ROACH": 2,
+        "OVERLORD": 4,
+        "INFESTATIONPIT": 1,
+        "DRONE": 29,
+        "SPAWNINGPOOL": 1,
+        "EGG": 2,
+        "ZERGLING": 6,
+        "LAIR": 1,
+        "BROODLING": 3,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 2,
+        "LARVA": 3,
+        "QUEEN": 1
+      },
+      "count": 56,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "ROACH": 2,
+        "DRONE": 18,
+        "BROODLING": 3,
+        "LARVA": 2,
+        "EGG": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6735,
+      "seconds": 300.67,
+      "player_id": 0,
+      "visible": {
+        "LAIR": 1,
+        "OVERLORD": 4,
+        "ZERGLING": 5,
+        "SPAWNINGPOOL": 1,
+        "QUEEN": 1,
+        "EXTRACTOR": 2,
+        "ROACHWARREN": 1,
+        "DRONE": 24,
+        "LARVA": 6,
+        "INFESTATIONPIT": 1,
+        "EGG": 1,
+        "ROACH": 2
+      },
+      "count": 49,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 7,
+        "LARVA": 2
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 6960,
+      "seconds": 310.714,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 22,
+        "OVERLORD": 5,
+        "EXTRACTOR": 2,
+        "LARVA": 3,
+        "EGG": 3,
+        "ROACH": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "ZERGLING": 1,
+        "INFESTATIONPIT": 1,
+        "QUEEN": 2,
+        "LAIR": 1
+      },
+      "count": 44,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "LARVA": 1,
+        "ROACH": 2,
+        "ZERGLING": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7184,
+      "seconds": 320.714,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 23,
+        "EGG": 2,
+        "LARVA": 2,
+        "OVERLORD": 5,
+        "INFESTATIONPIT": 1,
+        "LAIR": 1,
+        "ROACHWARREN": 1,
+        "QUEEN": 2,
+        "EXTRACTOR": 2,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 40,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "QUEEN": 2,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7409,
+      "seconds": 330.759,
+      "player_id": 0,
+      "visible": {
+        "OVERLORD": 5,
+        "LAIR": 1,
+        "DRONE": 22,
+        "LARVA": 3,
+        "EXTRACTOR": 2,
+        "EGG": 3,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 39,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "OVERLORD": 4,
+        "LARVA": 3,
+        "DRONE": 3,
+        "EGG": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7635,
+      "seconds": 340.848,
+      "player_id": 0,
+      "visible": {
+        "EGG": 5,
+        "DRONE": 22,
+        "LARVA": 1,
+        "OVERLORD": 5,
+        "EXTRACTOR": 2,
+        "ZERGLING": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "LAIR": 1
+      },
+      "count": 40,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "EGG": 4,
+        "LARVA": 1,
+        "OVERLORD": 2,
+        "ZERGLING": 2,
+        "DRONE": 4,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1,
+        "LAIR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 7860,
+      "seconds": 350.893,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 24,
+        "OVERLORD": 5,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 2,
+        "ROACH": 2,
+        "SPAWNINGPOOL": 1,
+        "EGG": 2,
+        "LAIR": 1
+      },
+      "count": 38,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "OVERLORD": 1,
+        "DRONE": 6,
+        "ROACH": 2,
+        "EGG": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1,
+        "LAIR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8085,
+      "seconds": 360.938,
+      "player_id": 0,
+      "visible": {
+        "SPAWNINGPOOL": 1,
+        "OVERLORD": 5,
+        "DRONE": 24,
+        "EGG": 2,
+        "EXTRACTOR": 2,
+        "ROACHWARREN": 1,
+        "LARVA": 3,
+        "LAIR": 1
+      },
+      "count": 39,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 14,
+        "EGG": 2,
+        "OVERLORD": 4,
+        "LARVA": 3,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 2,
+        "ROACHWARREN": 1,
+        "LAIR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8310,
+      "seconds": 370.982,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 24,
+        "QUEEN": 1,
+        "LARVA": 3,
+        "OVERLORD": 4,
+        "EXTRACTOR": 1,
+        "LAIR": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 35,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 7,
+        "QUEEN": 1,
+        "LARVA": 3,
+        "OVERLORD": 3,
+        "EXTRACTOR": 1,
+        "LAIR": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8534,
+      "seconds": 380.982,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 23,
+        "OVERLORD": 4,
+        "LARVA": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 33,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "OVERLORD": 2,
+        "LARVA": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8759,
+      "seconds": 391.027,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 22,
+        "OVERLORD": 3,
+        "SPAWNINGPOOL": 1,
+        "LARVA": 3,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "count": 31,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 16,
+        "LARVA": 3,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 8984,
+      "seconds": 401.071,
+      "player_id": 0,
+      "visible": {
+        "SPAWNINGPOOL": 1,
+        "DRONE": 21,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1,
+        "OVERLORD": 3,
+        "LARVA": 2
+      },
+      "count": 29,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 18,
+        "OVERLORD": 3,
+        "LARVA": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9209,
+      "seconds": 411.116,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 18,
+        "SPAWNINGPOOL": 1,
+        "OVERLORD": 3,
+        "EXTRACTOR": 1
+      },
+      "count": 23,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "live_visible": {
+        "DRONE": 13,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": false
+    },
+    {
+      "loop": 9344,
+      "seconds": 417.143,
+      "player_id": 0,
+      "visible": {
+        "DRONE": 16,
+        "OVERLORD": 2
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 23040
+      },
+      "grid_sha256": "46e2096b907947368d310929303a04005b39c4a278e3a7de2225c355b4522694",
+      "same_grid_as_live_final": false
+    }
+  ],
+  "matching_samples": 0,
+  "logged_samples": 42
+}

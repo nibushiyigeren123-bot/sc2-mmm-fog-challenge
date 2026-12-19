@@ -1,0 +1,1563 @@
+{
+  "race": "T",
+  "source": "20261219-194934-997164-Terran.SC2Replay",
+  "sha256": "9c17cb8a2264582638d8b6bf5ff28e8b5f1a52b0b1297e4a041b8e7ac3b33aec",
+  "observed_player_id": 1,
+  "disable_fog": false,
+  "version": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "opening": {
+    "t": 0.0,
+    "event": "start",
+    "home": [
+      114.5,
+      25.5
+    ],
+    "enemy_start": [
+      29.5,
+      134.5
+    ],
+    "scvs": 12,
+    "minerals": 50
+  },
+  "battle_loop": 3808,
+  "recorded_end_loop": 12692,
+  "records": [
+    {
+      "loop": 0,
+      "seconds": 0.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22594,
+        "2": 446
+      },
+      "grid_sha256": "5bf324d84d98801e1783710720d3d2f0096ae32aad1cbe6228253b54c1d09102",
+      "live_visible": {},
+      "same_as_live": true,
+      "camera": [
+        29.5,
+        134.5,
+        32
+      ]
+    },
+    {
+      "loop": 224,
+      "seconds": 10.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22286,
+        "2": 695,
+        "1": 59
+      },
+      "grid_sha256": "677b02c006a506d14621a5c1ef921202efca478175d309b7c144c5625d49c270",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 448,
+      "seconds": 20.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 21598,
+        "2": 796,
+        "1": 646
+      },
+      "grid_sha256": "a094356108d7fce2d838df8587d4adcee035be8c4f639cd50326b26a48a8f7f3",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 672,
+      "seconds": 30.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19895,
+        "2": 2275,
+        "1": 870
+      },
+      "grid_sha256": "061c846a6bae1e06e7922a91ddea2fa77e00df03245097a0f0a774aa7a7cb7ef",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 896,
+      "seconds": 40.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19720,
+        "2": 983,
+        "1": 2337
+      },
+      "grid_sha256": "c29c7020f5e0195e95306ba04a6a46ae3223304e1db6e3d8e5cb7a9899f65a29",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1120,
+      "seconds": 50.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19685,
+        "2": 815,
+        "1": 2540
+      },
+      "grid_sha256": "2215627f5e4adb67872e9ab2064ff4f534c78842e402b9f691eabe565d8f64d7",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1344,
+      "seconds": 60.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19666,
+        "2": 863,
+        "1": 2511
+      },
+      "grid_sha256": "f979c7d39c52e9d7a55ef1d59c7770506b865bb4e50f5d7532f47bfa9bd44d29",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1568,
+      "seconds": 70.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19651,
+        "2": 1064,
+        "1": 2325
+      },
+      "grid_sha256": "5fa0bec05819e163954252fecde96d482c77797e0088f88f497b042b24f2a487",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1792,
+      "seconds": 80.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19650,
+        "2": 1129,
+        "1": 2261
+      },
+      "grid_sha256": "41a1668139aa8b0b7e8c6bdaf8f5520f9c82f94bad9227fb68a19d9717ab8663",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2016,
+      "seconds": 90.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19642,
+        "2": 1104,
+        "1": 2294
+      },
+      "grid_sha256": "ad1a5e40122eb018e4fcc56926249b519a4c097a4fdd34cf270fecd309ac4460",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2240,
+      "seconds": 100.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19438,
+        "2": 1193,
+        "1": 2409
+      },
+      "grid_sha256": "20c89f8b035504a4761fe4314cc080e6669f7b5a6b45de5b7180d7603e7ebfbc",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2464,
+      "seconds": 110.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18426,
+        "1": 3405,
+        "2": 1209
+      },
+      "grid_sha256": "ab37166010c701a9d00f48eab721648da9613cfc23c8c49d10cc7fac64da2d4e",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2688,
+      "seconds": 120.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18268,
+        "1": 3697,
+        "2": 1075
+      },
+      "grid_sha256": "6e83d546640e30a74f8219d057d9f26cc8e5a5412998b06f728dba1d46bf1c2d",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2912,
+      "seconds": 130.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18232,
+        "2": 1109,
+        "1": 3699
+      },
+      "grid_sha256": "4f51b3665b84a6dc2a351704c7f27903cd3df93fb24391cee1ffc6894b212364",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3136,
+      "seconds": 140.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18232,
+        "2": 1111,
+        "1": 3697
+      },
+      "grid_sha256": "77247fac79b6bd1594b4f1b4356bbf9647915f1be917b0097a29c8ebdd742ccd",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3360,
+      "seconds": 150.0,
+      "player_id": 1,
+      "visible": {
+        "COMMANDCENTER": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17827,
+        "2": 1630,
+        "1": 3583
+      },
+      "grid_sha256": "c9d00f3782bc4fbfcb60da3a127d3108d6613e85977e24822ba01e2b09812849",
+      "live_visible": {
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 3584,
+      "seconds": 160.0,
+      "player_id": 1,
+      "visible": {
+        "SCV": 3,
+        "COMMANDCENTER": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17593,
+        "2": 1986,
+        "1": 3461
+      },
+      "grid_sha256": "c71823e263b050c383c22369ff0d62185d52bb0900ae42e71bf09911fc24e908",
+      "live_visible": {
+        "SCV": 3,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 3808,
+      "seconds": 170.0,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 3,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 10,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17307,
+        "2": 2100,
+        "1": 3633
+      },
+      "grid_sha256": "db795ebb5e5ecf488bef3f7776647b8e808d2e600b8426a68682d355c2b05e5b",
+      "live_visible": {
+        "MARINE": 3,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 2,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true,
+      "camera": [
+        39,
+        130,
+        32
+      ]
+    },
+    {
+      "loop": 4032,
+      "seconds": 180.0,
+      "player_id": 1,
+      "visible": {
+        "SCV": 11,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "MARINE": 1
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16944,
+        "2": 1881,
+        "1": 4215
+      },
+      "grid_sha256": "6a924b1658f892350f18ef74dba99324c4d604f16cf88b05e5400b1b519165aa",
+      "live_visible": {
+        "SCV": 11,
+        "MARINE": 1,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 2,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4256,
+      "seconds": 190.0,
+      "player_id": 1,
+      "visible": {
+        "HELLION": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 9,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16808,
+        "2": 1881,
+        "1": 4351
+      },
+      "grid_sha256": "4fe9ed44344af57e7e574f63dd9e45acd3a32d719fb8ab08a9d3f87b00c16917",
+      "live_visible": {
+        "HELLION": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2,
+        "FACTORY": 1,
+        "COMMANDCENTER": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4480,
+      "seconds": 200.0,
+      "player_id": 1,
+      "visible": {
+        "SCV": 6,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1,
+        "HELLION": 1
+      },
+      "count": 11,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16808,
+        "2": 1528,
+        "1": 4704
+      },
+      "grid_sha256": "914634aaf08cac18b4d36e70cf22fd61ceaa2778281ada4e527bf4d2c9b61727",
+      "live_visible": {
+        "SCV": 6,
+        "HELLION": 1,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4704,
+      "seconds": 210.0,
+      "player_id": 1,
+      "visible": {
+        "SCV": 4,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16800,
+        "2": 1532,
+        "1": 4708
+      },
+      "grid_sha256": "0ab975177117b14e20414a39b315bf44570fa3354c42a49536cec6d0b5df9584",
+      "live_visible": {
+        "SCV": 4,
+        "BARRACKS": 2,
+        "SUPPLYDEPOTLOWERED": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4932,
+      "seconds": 220.179,
+      "player_id": 1,
+      "visible": {
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 2
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16800,
+        "2": 1583,
+        "1": 4657
+      },
+      "grid_sha256": "9d05026a0e4c9f96b78951ef1fd1204ae87d08072389ad4e24580121ff726d7f",
+      "live_visible": {
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 2
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5156,
+      "seconds": 230.179,
+      "player_id": 1,
+      "visible": {
+        "SIEGETANK": 1,
+        "SCV": 2,
+        "COMMANDCENTER": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16765,
+        "2": 1559,
+        "1": 4716
+      },
+      "grid_sha256": "691db4ac93d249375f5204c495530393fc00ce5e4a36470c09f4f0bb9df3fe10",
+      "live_visible": {
+        "SIEGETANK": 1,
+        "SCV": 2,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5380,
+      "seconds": 240.179,
+      "player_id": 1,
+      "visible": {
+        "SIEGETANK": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16567,
+        "2": 1645,
+        "1": 4828
+      },
+      "grid_sha256": "23f0de9149653916052b94311363992de6f989697785d9bc154326671889954a",
+      "live_visible": {
+        "SIEGETANK": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5604,
+      "seconds": 250.179,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 1,
+        "BARRACKS": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16563,
+        "2": 1619,
+        "1": 4858
+      },
+      "grid_sha256": "1e15c3560a609bdbb231890793213e884c55f763e72868d6fe310febb33cb6ed",
+      "live_visible": {
+        "MARINE": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5832,
+      "seconds": 260.357,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 1,
+        "SIEGETANK": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16551,
+        "2": 1306,
+        "1": 5183
+      },
+      "grid_sha256": "9acba2f28c323926299507e45d06d1dcd4616b2d5e206424b6d431c52030e1be",
+      "live_visible": {
+        "MARINE": 1,
+        "SIEGETANK": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6056,
+      "seconds": 270.357,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16551,
+        "2": 1537,
+        "1": 4952
+      },
+      "grid_sha256": "17b5e2e56565c62afc4621e9562def005ad2be1d7684a19dda8fdd80352cb376",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 6280,
+      "seconds": 280.357,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16551,
+        "2": 1316,
+        "1": 5173
+      },
+      "grid_sha256": "923ceacdf1151ec54825be58cd6247708067cefe0cdc627168a5bc6b9c9bbeba",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 6504,
+      "seconds": 290.357,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16551,
+        "2": 1503,
+        "1": 4986
+      },
+      "grid_sha256": "aaf6b441762cb870afbe474eafbb4715b6477ab4f5f124fda098cad1c205dd39",
+      "live_visible": {
+        "MARINE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6732,
+      "seconds": 300.536,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16551,
+        "2": 1314,
+        "1": 5175
+      },
+      "grid_sha256": "e5cb3f6b597d5eb33bd6ee9ae5b5ffd56a1917cfed1250801d5eaa1fbb241e7a",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 6956,
+      "seconds": 310.536,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16544,
+        "2": 1361,
+        "1": 5135
+      },
+      "grid_sha256": "0117ce494aa8552ff99dd353bd1b4df11949d13b3231de1b034ac8c58793c5ce",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 7180,
+      "seconds": 320.536,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16238,
+        "2": 1974,
+        "1": 4828
+      },
+      "grid_sha256": "f9ea9324b11e673a1c459687caed7fbd6dedffbbe7f574198629223f82b66bf6",
+      "live_visible": {
+        "MARINE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7404,
+      "seconds": 330.536,
+      "player_id": 1,
+      "visible": {
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 1,
+        "SIEGETANK": 1,
+        "MARINE": 1
+      },
+      "count": 5,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16204,
+        "2": 2271,
+        "1": 4565
+      },
+      "grid_sha256": "be9b9b33d98ef2d2179578df0b9344adb0d579253493d2ae2940d078a3000a08",
+      "live_visible": {
+        "SIEGETANK": 1,
+        "MARINE": 1,
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7628,
+      "seconds": 340.536,
+      "player_id": 1,
+      "visible": {
+        "SCV": 1,
+        "SIEGETANKSIEGED": 1,
+        "MARINE": 5
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16203,
+        "2": 1617,
+        "1": 5220
+      },
+      "grid_sha256": "d90d25e43c438954929f73193a5d364603397f86f954d90b911160e77e0ddeb4",
+      "live_visible": {
+        "SCV": 1,
+        "SIEGETANKSIEGED": 1,
+        "MARINE": 5
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7852,
+      "seconds": 350.536,
+      "player_id": 1,
+      "visible": {
+        "SCV": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16187,
+        "2": 1750,
+        "1": 5103
+      },
+      "grid_sha256": "80f4fba1ab5946dad405d0f460e1be89324be155d8f6f36e42027e62f71c1816",
+      "live_visible": {
+        "SCV": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8076,
+      "seconds": 360.536,
+      "player_id": 1,
+      "visible": {
+        "ORBITALCOMMAND": 1,
+        "SCV": 1,
+        "MARINE": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16025,
+        "2": 2250,
+        "1": 4765
+      },
+      "grid_sha256": "c843a21b401f1d31fc2fbebd93b9062098d18cc76e2c6844b2efbc8a665c3580",
+      "live_visible": {
+        "SCV": 1,
+        "MARINE": 1,
+        "ORBITALCOMMAND": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8300,
+      "seconds": 370.536,
+      "player_id": 1,
+      "visible": {
+        "MARINE": 4,
+        "BARRACKSTECHLAB": 2,
+        "BARRACKS": 2,
+        "SIEGETANK": 1
+      },
+      "count": 9,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16024,
+        "2": 2171,
+        "1": 4845
+      },
+      "grid_sha256": "aa653be899afcf3cb2a8be9711f018b72b1dc4680e487ed645f921fc404e1191",
+      "live_visible": {
+        "MARINE": 4,
+        "SIEGETANK": 1,
+        "BARRACKSTECHLAB": 2,
+        "BARRACKS": 2
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8524,
+      "seconds": 380.536,
+      "player_id": 1,
+      "visible": {
+        "SIEGETANKSIEGED": 1,
+        "SCV": 1,
+        "MARINE": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16006,
+        "2": 1757,
+        "1": 5277
+      },
+      "grid_sha256": "c510655209f01b5cdc247c93e6d3dc670d46b2d92a4f0e19a0deb47733572486",
+      "live_visible": {
+        "SIEGETANKSIEGED": 1,
+        "SCV": 1,
+        "MARINE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8748,
+      "seconds": 390.536,
+      "player_id": 1,
+      "visible": {
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 2,
+        "SCV": 3,
+        "ORBITALCOMMAND": 1
+      },
+      "count": 8,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16002,
+        "2": 1993,
+        "1": 5045
+      },
+      "grid_sha256": "5aba18c9958b61ba7990ba4bd31e6c6d9e4d48da1c9ad00b9aca0d09c991e6b1",
+      "live_visible": {
+        "SCV": 3,
+        "BARRACKS": 2,
+        "BARRACKSTECHLAB": 2,
+        "ORBITALCOMMAND": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8972,
+      "seconds": 400.536,
+      "player_id": 1,
+      "visible": {
+        "BARRACKSTECHLAB": 2,
+        "SCV": 3,
+        "BARRACKS": 3,
+        "SUPPLYDEPOTLOWERED": 1,
+        "MARAUDER": 1,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 12,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15992,
+        "2": 2045,
+        "1": 5003
+      },
+      "grid_sha256": "ec47142133db5c58a6b54110248abe7e7e41fbeecc7c63ddb23cb21b9661b419",
+      "live_visible": {
+        "SCV": 3,
+        "MARAUDER": 1,
+        "BARRACKSTECHLAB": 2,
+        "BARRACKS": 3,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9196,
+      "seconds": 410.536,
+      "player_id": 1,
+      "visible": {
+        "ORBITALCOMMAND": 2,
+        "BARRACKSREACTOR": 1,
+        "SCV": 7,
+        "BARRACKS": 4,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKSTECHLAB": 1
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15992,
+        "2": 2168,
+        "1": 4880
+      },
+      "grid_sha256": "464caf6fcb988a8e196831edc41a7e93272f7de51bd5dd738fd6fa36e293b92d",
+      "live_visible": {
+        "SCV": 7,
+        "ORBITALCOMMAND": 2,
+        "BARRACKSREACTOR": 1,
+        "BARRACKS": 4,
+        "FACTORY": 1,
+        "FACTORYTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKSTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9420,
+      "seconds": 420.536,
+      "player_id": 1,
+      "visible": {
+        "ORBITALCOMMAND": 2,
+        "SCV": 4,
+        "MEDIVAC": 1,
+        "FACTORYTECHLAB": 1,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 4,
+        "BARRACKSTECHLAB": 1,
+        "BARRACKSREACTOR": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15992,
+        "2": 2143,
+        "1": 4905
+      },
+      "grid_sha256": "7376f3f4a205368048b22ffc2681597ecfb12d485fa91227aaaadf88fb85fb8f",
+      "live_visible": {
+        "SCV": 4,
+        "MEDIVAC": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORYTECHLAB": 1,
+        "FACTORY": 1,
+        "SUPPLYDEPOTLOWERED": 2,
+        "BARRACKS": 4,
+        "BARRACKSTECHLAB": 1,
+        "BARRACKSREACTOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9644,
+      "seconds": 430.536,
+      "player_id": 1,
+      "visible": {
+        "SCV": 20,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "BARRACKS": 4,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 33,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15837,
+        "2": 2428,
+        "1": 4775
+      },
+      "grid_sha256": "2f90a9c05a1342189b11518e98cb0e192f9ea9528fd26d7da6cbf2d60074fe05",
+      "live_visible": {
+        "SCV": 20,
+        "FACTORY": 1,
+        "REFINERY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "BARRACKS": 4,
+        "BARRACKSREACTOR": 1,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9868,
+      "seconds": 440.536,
+      "player_id": 1,
+      "visible": {
+        "STARPORT": 1,
+        "SCV": 6,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKSREACTOR": 1,
+        "REFINERY": 2,
+        "ORBITALCOMMAND": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORY": 1,
+        "BARRACKS": 3,
+        "FACTORYTECHLAB": 1
+      },
+      "count": 23,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15625,
+        "2": 2556,
+        "1": 4859
+      },
+      "grid_sha256": "0c050cf408bd77272f1e508f80179d1c332615fb1b1775a70b9505dcc84da8ef",
+      "live_visible": {
+        "SCV": 6,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "BARRACKSREACTOR": 1,
+        "REFINERY": 2,
+        "ORBITALCOMMAND": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "FACTORY": 1,
+        "BARRACKS": 3,
+        "FACTORYTECHLAB": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 10092,
+      "seconds": 450.536,
+      "player_id": 1,
+      "visible": {
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "SCV": 4,
+        "STARPORT": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "BARRACKS": 2,
+        "ENGINEERINGBAY": 1,
+        "MULE": 1
+      },
+      "count": 19,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15497,
+        "2": 2883,
+        "1": 4660
+      },
+      "grid_sha256": "3b5800a812dda3565793ed69251be726284cc8ca7231db51870d2e25ae22da9b",
+      "live_visible": {
+        "SCV": 4,
+        "MULE": 1,
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "SUPPLYDEPOTLOWERED": 4,
+        "STARPORT": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "BARRACKS": 2,
+        "ENGINEERINGBAY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 10316,
+      "seconds": 460.536,
+      "player_id": 1,
+      "visible": {
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "ENGINEERINGBAY": 1,
+        "STARPORT": 1,
+        "SCV": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "VIKINGASSAULT": 1,
+        "BARRACKS": 2
+      },
+      "count": 15,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15471,
+        "2": 3070,
+        "1": 4499
+      },
+      "grid_sha256": "78ca45120813965df4cba42b7a8665095bf390f1099a634518cfb1076cc3af9a",
+      "live_visible": {
+        "SCV": 1,
+        "VIKINGASSAULT": 1,
+        "FACTORY": 1,
+        "STARPORTTECHLAB": 1,
+        "ORBITALCOMMAND": 2,
+        "REFINERY": 2,
+        "ENGINEERINGBAY": 1,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 2
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 10540,
+      "seconds": 470.536,
+      "player_id": 1,
+      "visible": {
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 1,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORY": 1,
+        "STARPORT": 1,
+        "REFINERY": 2,
+        "SCV": 1
+      },
+      "count": 13,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15443,
+        "2": 2956,
+        "1": 4641
+      },
+      "grid_sha256": "10b7c8d20701b06da18235aa07928cfd5f951c937d9cacdf106982643df8a87a",
+      "live_visible": {
+        "SCV": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "BARRACKS": 1,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "ORBITALCOMMAND": 2,
+        "FACTORY": 1,
+        "STARPORT": 1,
+        "REFINERY": 2
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 10764,
+      "seconds": 480.536,
+      "player_id": 1,
+      "visible": {
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "SCV": 1,
+        "REFINERY": 2,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "count": 12,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15417,
+        "2": 2874,
+        "1": 4749
+      },
+      "grid_sha256": "25f08e62baa6866b8d53cc6bdf67985234795483b514a7cf0b199f258a179bc7",
+      "live_visible": {
+        "SCV": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 2,
+        "SUPPLYDEPOTLOWERED": 3,
+        "ORBITALCOMMAND": 2,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 10988,
+      "seconds": 490.536,
+      "player_id": 1,
+      "visible": {
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MISSILETURRET": 1,
+        "SCV": 2,
+        "ORBITALCOMMAND": 1,
+        "REFINERY": 1,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "count": 12,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15354,
+        "2": 2804,
+        "1": 4882
+      },
+      "grid_sha256": "9006d4616df8b82d7ec199039976a4d4677fa59df22e93ca4c6442dd7610a038",
+      "live_visible": {
+        "SCV": 2,
+        "STARPORTTECHLAB": 1,
+        "ENGINEERINGBAY": 1,
+        "SUPPLYDEPOTLOWERED": 3,
+        "MISSILETURRET": 1,
+        "ORBITALCOMMAND": 1,
+        "REFINERY": 1,
+        "STARPORT": 1,
+        "BARRACKS": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 11212,
+      "seconds": 500.536,
+      "player_id": 1,
+      "visible": {
+        "STARPORT": 1,
+        "SCV": 6,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 1
+      },
+      "count": 12,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15311,
+        "2": 2689,
+        "1": 5040
+      },
+      "grid_sha256": "1815adc3780f6f84935190127969b5895b48f5b98c2d42b36cd065aeb9fe4efb",
+      "live_visible": {
+        "SCV": 6,
+        "STARPORT": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "BARRACKS": 1,
+        "ENGINEERINGBAY": 1,
+        "STARPORTTECHLAB": 1,
+        "REFINERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 11436,
+      "seconds": 510.536,
+      "player_id": 1,
+      "visible": {
+        "SCV": 4,
+        "STARPORT": 1,
+        "ENGINEERINGBAY": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15294,
+        "2": 2518,
+        "1": 5228
+      },
+      "grid_sha256": "92e56c4fbfdd141937ed2d8874315ce01121483a07b9560689f4470b31f7dbf6",
+      "live_visible": {
+        "SCV": 4,
+        "STARPORT": 1,
+        "ENGINEERINGBAY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 11660,
+      "seconds": 520.536,
+      "player_id": 1,
+      "visible": {
+        "SCV": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15248,
+        "2": 2372,
+        "1": 5420
+      },
+      "grid_sha256": "74878134cd1fb6c73a486d9c2fecbf6cd6f2cf1ca8930e0b61a0d04cd27bab31",
+      "live_visible": {
+        "SCV": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 11884,
+      "seconds": 530.536,
+      "player_id": 1,
+      "visible": {
+        "REFINERY": 2,
+        "MISSILETURRET": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15046,
+        "2": 2570,
+        "1": 5424
+      },
+      "grid_sha256": "30f08e408150fd111129e3b054a4d496a098b121d75f4737c55f582c44a40618",
+      "live_visible": {
+        "REFINERY": 2,
+        "MISSILETURRET": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 12108,
+      "seconds": 540.536,
+      "player_id": 1,
+      "visible": {
+        "REFINERY": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 14941,
+        "2": 2450,
+        "1": 5649
+      },
+      "grid_sha256": "fc43a613760be23f63be6111756dc2662e9fc6cbbd8eab63ec16b0ebd77f0cf8",
+      "live_visible": {
+        "REFINERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 12332,
+      "seconds": 550.536,
+      "player_id": 1,
+      "visible": {
+        "SUPPLYDEPOTLOWERED": 1,
+        "SCV": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 14743,
+        "2": 2238,
+        "1": 6059
+      },
+      "grid_sha256": "0e54c55cc9fce44dc10d2e3dd3b00888114b529a1d975f3ff0cb16fdead40690",
+      "live_visible": {
+        "SCV": 1,
+        "SUPPLYDEPOTLOWERED": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 12556,
+      "seconds": 560.536,
+      "player_id": 1,
+      "visible": {
+        "RAVEN": 1,
+        "COMMANDCENTER": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 14546,
+        "2": 1975,
+        "1": 6519
+      },
+      "grid_sha256": "bb31d959cdf852493c0e9879e3f00ebaf93a0f7f2b46e860f088f95b61d6d1d8",
+      "live_visible": {
+        "RAVEN": 1,
+        "COMMANDCENTER": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 12692,
+      "seconds": 566.607,
+      "player_id": 1,
+      "visible": {
+        "SCV": 4
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 14208,
+        "2": 2339,
+        "1": 6493
+      },
+      "grid_sha256": "7376d08190484e44eeab45821d6a83f2f379e495b93ee672e470db36a5534f35",
+      "same_grid_as_live_final": true
+    }
+  ],
+  "matching_samples": 57,
+  "logged_samples": 57
+}

@@ -1,0 +1,1091 @@
+{
+  "race": "Z",
+  "source": "20261219-195234-881931-Zerg.SC2Replay",
+  "sha256": "4b67d6b2f1a28709da788849ea08883d0f18bcc8aa81fc5a36d0f85d1f5a3375",
+  "observed_player_id": 1,
+  "disable_fog": false,
+  "version": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "opening": {
+    "t": 0.0,
+    "event": "start",
+    "home": [
+      114.5,
+      25.5
+    ],
+    "enemy_start": [
+      29.5,
+      134.5
+    ],
+    "scvs": 12,
+    "minerals": 50
+  },
+  "battle_loop": 4928,
+  "recorded_end_loop": 9344,
+  "records": [
+    {
+      "loop": 0,
+      "seconds": 0.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22594,
+        "2": 446
+      },
+      "grid_sha256": "5bf324d84d98801e1783710720d3d2f0096ae32aad1cbe6228253b54c1d09102",
+      "live_visible": {},
+      "same_as_live": true,
+      "camera": [
+        29.5,
+        134.5,
+        32
+      ]
+    },
+    {
+      "loop": 224,
+      "seconds": 10.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22356,
+        "2": 635,
+        "1": 49
+      },
+      "grid_sha256": "67ad7a2932ac0156212e96cbf9478cc780a33f9cd07075fff6339a0856a02421",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 448,
+      "seconds": 20.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 21689,
+        "2": 852,
+        "1": 499
+      },
+      "grid_sha256": "2bd960b7d228d9bf26022b3804fcb25ea5c607abc641a8bf2301ea607b5168b9",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 672,
+      "seconds": 30.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 21023,
+        "2": 949,
+        "1": 1068
+      },
+      "grid_sha256": "b78d120f58f1f1dd6422d766e6d8315a5cd536a5c804bc1b5e312ae483c6403d",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 896,
+      "seconds": 40.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19699,
+        "2": 1157,
+        "1": 2184
+      },
+      "grid_sha256": "49465ada036faf66aa4b8b769ed08af1cc8e5ec761ae650241ed47fac08792c8",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1120,
+      "seconds": 50.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19323,
+        "1": 2678,
+        "2": 1039
+      },
+      "grid_sha256": "97e4a3f250dc5b6fba481d63a948491ded27d4a0f83324ca2b630234180eaf2a",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1344,
+      "seconds": 60.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18437,
+        "1": 3574,
+        "2": 1029
+      },
+      "grid_sha256": "6c733be1bd8b8dafed4d0d3971ae32bae629732db4da572552af64a589b0b413",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1568,
+      "seconds": 70.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18357,
+        "2": 879,
+        "1": 3804
+      },
+      "grid_sha256": "15370abdf6135d5fcbb6629530bad335b67639b1ffd4f960c29d382d3c4f0ac4",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1792,
+      "seconds": 80.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18311,
+        "2": 973,
+        "1": 3756
+      },
+      "grid_sha256": "b0e57c2f8026866964bd9122f0d12c799240aa9c155f8590cae94dbb328fe402",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2016,
+      "seconds": 90.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18296,
+        "2": 971,
+        "1": 3773
+      },
+      "grid_sha256": "87f2f652c7d6cf8ef9b8d90537f1b50728f03f4370675c65146cc79e93051045",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2240,
+      "seconds": 100.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18295,
+        "1": 3664,
+        "2": 1081
+      },
+      "grid_sha256": "82c4c1cd668670970533bf7c21b3cfe3814a3548ad1a777f9a1f02942f2e83e8",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2464,
+      "seconds": 110.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18294,
+        "1": 3464,
+        "2": 1282
+      },
+      "grid_sha256": "d42336d01d0dd4b5448d4fca9a4a8f20e7cff1764d8d164af54c9e2bec15918c",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2688,
+      "seconds": 120.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18265,
+        "1": 3346,
+        "2": 1429
+      },
+      "grid_sha256": "38533a91b4f5820bbce5b36acb8c53a72e2ee35d23efca013aab98d162bcd83a",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2912,
+      "seconds": 130.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18244,
+        "2": 1315,
+        "1": 3481
+      },
+      "grid_sha256": "4cbc04e48879d87e4660b4966876091854a6e590283fcd5afbdf62c7cef5f4b6",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3136,
+      "seconds": 140.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18218,
+        "2": 1199,
+        "1": 3623
+      },
+      "grid_sha256": "19589b05286cd7cf19acc9f59d02e263ae970546aa1c5c6eb5ca37293522d99b",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3360,
+      "seconds": 150.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18197,
+        "2": 1134,
+        "1": 3709
+      },
+      "grid_sha256": "d5db792366be015160e0a2b608d51b6b72d7c0e893931ceda0ea20b1c6818975",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3584,
+      "seconds": 160.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18193,
+        "1": 3702,
+        "2": 1145
+      },
+      "grid_sha256": "738610bcfdba64dd956f730e3d8879e3c8848dbde9965c33a9ff7d716d03b6ba",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3808,
+      "seconds": 170.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18183,
+        "1": 3672,
+        "2": 1185
+      },
+      "grid_sha256": "0300cea2dbac6b7777823f21798a1cefb3d29a5cc538fe2a734693a800c36784",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 4032,
+      "seconds": 180.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18182,
+        "2": 1156,
+        "1": 3702
+      },
+      "grid_sha256": "b7e5e495de7c24638f81f29987dbc1535719e1d79834844868531127387d8ea9",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 4256,
+      "seconds": 190.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18166,
+        "2": 1175,
+        "1": 3699
+      },
+      "grid_sha256": "51f6dc7cba50cb0defbb5e640dbc4e859e30da471045f78dc012ed02faa17284",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 4480,
+      "seconds": 200.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18166,
+        "2": 1181,
+        "1": 3693
+      },
+      "grid_sha256": "724a4678e54cd794949e5a65619314b9344ac268db83a78b4037ba1923043ae3",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 4704,
+      "seconds": 210.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18145,
+        "2": 1245,
+        "1": 3650
+      },
+      "grid_sha256": "b3c580ada45c3318b82ed2b58be7fa619b96acefefb9d492cc64e803b40d8bc3",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 4928,
+      "seconds": 220.0,
+      "player_id": 1,
+      "visible": {
+        "ROACH": 2,
+        "ZERGLING": 5,
+        "OVERLORD": 1
+      },
+      "count": 8,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17809,
+        "1": 3765,
+        "2": 1466
+      },
+      "grid_sha256": "1c21a6cc440dc293c76cd783ad3df37287003b85642c63dda55b53996e645df8",
+      "live_visible": {
+        "ROACH": 2,
+        "ZERGLING": 5,
+        "OVERLORD": 1
+      },
+      "same_as_live": true,
+      "camera": [
+        64,
+        123,
+        32
+      ]
+    },
+    {
+      "loop": 5153,
+      "seconds": 230.045,
+      "player_id": 1,
+      "visible": {
+        "ROACH": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17762,
+        "1": 3971,
+        "2": 1307
+      },
+      "grid_sha256": "b8aefd912137253f4f2aae47ee98e0c4259c875ee3d0763085acc6d3b760321b",
+      "live_visible": {
+        "ROACH": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5384,
+      "seconds": 240.357,
+      "player_id": 1,
+      "visible": {
+        "EGG": 4,
+        "HATCHERY": 1,
+        "OVERLORD": 2
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17642,
+        "1": 3755,
+        "2": 1643
+      },
+      "grid_sha256": "3f13706a7536734295af0c3c9e61e830057f0d4954f5c810a7e252ef9ea9b479",
+      "live_visible": {
+        "EGG": 4,
+        "OVERLORD": 2,
+        "HATCHERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5610,
+      "seconds": 250.446,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 4,
+        "HATCHERY": 1,
+        "EGG": 4,
+        "OVERLORD": 1
+      },
+      "count": 10,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17529,
+        "1": 3781,
+        "2": 1730
+      },
+      "grid_sha256": "c86b5d22a7faa51521a3274f4afd95bc741b0757dcd660855347a1e9d53d4c40",
+      "live_visible": {
+        "DRONE": 4,
+        "EGG": 4,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5834,
+      "seconds": 260.446,
+      "player_id": 1,
+      "visible": {
+        "HATCHERY": 1,
+        "EGG": 2,
+        "DRONE": 1,
+        "ROACH": 1,
+        "OVERLORD": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17428,
+        "1": 3788,
+        "2": 1824
+      },
+      "grid_sha256": "bb80cbae902b3efc9f2facb6be18c09a3b28179a015de769831e42de10b2e78c",
+      "live_visible": {
+        "EGG": 2,
+        "DRONE": 1,
+        "ROACH": 1,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6059,
+      "seconds": 270.491,
+      "player_id": 1,
+      "visible": {
+        "LARVA": 1,
+        "ROACH": 3,
+        "HATCHERY": 1,
+        "OVERLORD": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17386,
+        "1": 3958,
+        "2": 1696
+      },
+      "grid_sha256": "f47fced00fdda6696c72ed1e33dc1c7a9c3fb79481752f3401f9db214844d205",
+      "live_visible": {
+        "LARVA": 1,
+        "ROACH": 3,
+        "OVERLORD": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6286,
+      "seconds": 280.625,
+      "player_id": 1,
+      "visible": {
+        "EGG": 1,
+        "LARVA": 1,
+        "DRONE": 1,
+        "HATCHERY": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17362,
+        "1": 3886,
+        "2": 1792
+      },
+      "grid_sha256": "2b3162d11f2556e61052292016f415e745dc122e7ce47f18f40369707c9d7dec",
+      "live_visible": {
+        "EGG": 1,
+        "LARVA": 1,
+        "DRONE": 1,
+        "HATCHERY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6510,
+      "seconds": 290.625,
+      "player_id": 1,
+      "visible": {
+        "ROACH": 2,
+        "DRONE": 18,
+        "BROODLING": 3,
+        "LARVA": 2,
+        "EGG": 1
+      },
+      "count": 26,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17126,
+        "1": 3874,
+        "2": 2040
+      },
+      "grid_sha256": "c21b32688eb15b668d940213b46575eed1f519011bebf0ad923794dd8c89586a",
+      "live_visible": {
+        "ROACH": 2,
+        "DRONE": 18,
+        "BROODLING": 3,
+        "LARVA": 2,
+        "EGG": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6735,
+      "seconds": 300.67,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 7,
+        "LARVA": 2
+      },
+      "count": 9,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16949,
+        "1": 4153,
+        "2": 1938
+      },
+      "grid_sha256": "dac732e2b38abcddc2b7abaed81495140615eff6a61b90094d9bd01381881eaa",
+      "live_visible": {
+        "DRONE": 7,
+        "LARVA": 2
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6960,
+      "seconds": 310.714,
+      "player_id": 1,
+      "visible": {
+        "LARVA": 1,
+        "ROACH": 2,
+        "ZERGLING": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16697,
+        "1": 4293,
+        "2": 2050
+      },
+      "grid_sha256": "f5619febc832d204371e1d422cb3b90baa1ae2de9174c7c0f97f41b6948ac11b",
+      "live_visible": {
+        "LARVA": 1,
+        "ROACH": 2,
+        "ZERGLING": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7184,
+      "seconds": 320.714,
+      "player_id": 1,
+      "visible": {
+        "INFESTATIONPIT": 1,
+        "QUEEN": 2,
+        "SPAWNINGPOOL": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16576,
+        "1": 4513,
+        "2": 1951
+      },
+      "grid_sha256": "626cbfd39da4943e5922633811046678dea836db0bf2a72da96bffc275276a29",
+      "live_visible": {
+        "QUEEN": 2,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7409,
+      "seconds": 330.759,
+      "player_id": 1,
+      "visible": {
+        "OVERLORD": 4,
+        "LAIR": 1,
+        "LARVA": 3,
+        "DRONE": 3,
+        "EXTRACTOR": 1,
+        "EGG": 3,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16348,
+        "1": 4759,
+        "2": 1933
+      },
+      "grid_sha256": "24b5b8441bf0753964a39c33481c5c5e06f19e14916f6823c129e28261e1b5e7",
+      "live_visible": {
+        "OVERLORD": 4,
+        "LARVA": 3,
+        "DRONE": 3,
+        "EGG": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "INFESTATIONPIT": 1,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7635,
+      "seconds": 340.848,
+      "player_id": 1,
+      "visible": {
+        "EGG": 4,
+        "LARVA": 1,
+        "OVERLORD": 2,
+        "ZERGLING": 2,
+        "SPAWNINGPOOL": 1,
+        "DRONE": 4,
+        "EXTRACTOR": 1,
+        "LAIR": 1
+      },
+      "count": 16,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16282,
+        "1": 4588,
+        "2": 2170
+      },
+      "grid_sha256": "c31cc3555f46f035a1c16c4b14df17f3e860d3ce56105686f75a632f4f2cf747",
+      "live_visible": {
+        "EGG": 4,
+        "LARVA": 1,
+        "OVERLORD": 2,
+        "ZERGLING": 2,
+        "DRONE": 4,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1,
+        "LAIR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7860,
+      "seconds": 350.893,
+      "player_id": 1,
+      "visible": {
+        "OVERLORD": 1,
+        "DRONE": 6,
+        "ROACH": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1,
+        "EGG": 2,
+        "LAIR": 1
+      },
+      "count": 14,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16239,
+        "1": 4612,
+        "2": 2189
+      },
+      "grid_sha256": "5dc3fd08bc570c83ccc082df82fabbee2346b300f2770f220496961e6eaac26d",
+      "live_visible": {
+        "OVERLORD": 1,
+        "DRONE": 6,
+        "ROACH": 2,
+        "EGG": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1,
+        "LAIR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8085,
+      "seconds": 360.938,
+      "player_id": 1,
+      "visible": {
+        "SPAWNINGPOOL": 1,
+        "DRONE": 14,
+        "EGG": 2,
+        "EXTRACTOR": 2,
+        "OVERLORD": 4,
+        "ROACHWARREN": 1,
+        "LARVA": 3,
+        "LAIR": 1
+      },
+      "count": 28,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16077,
+        "1": 4491,
+        "2": 2472
+      },
+      "grid_sha256": "7d5201c0f37eb27ce24c0ac4a87439d1acb9f1162abb16b941fc977697038063",
+      "live_visible": {
+        "DRONE": 14,
+        "EGG": 2,
+        "OVERLORD": 4,
+        "LARVA": 3,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 2,
+        "ROACHWARREN": 1,
+        "LAIR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8310,
+      "seconds": 370.982,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 7,
+        "QUEEN": 1,
+        "LARVA": 3,
+        "EXTRACTOR": 1,
+        "OVERLORD": 3,
+        "LAIR": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16050,
+        "1": 4717,
+        "2": 2273
+      },
+      "grid_sha256": "0ad853a58e93ea064613b5fac81e1c6896424d6fa19d767a1d124ca1facdb251",
+      "live_visible": {
+        "DRONE": 7,
+        "QUEEN": 1,
+        "LARVA": 3,
+        "OVERLORD": 3,
+        "EXTRACTOR": 1,
+        "LAIR": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8534,
+      "seconds": 380.982,
+      "player_id": 1,
+      "visible": {
+        "OVERLORD": 2,
+        "LARVA": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "ROACHWARREN": 1
+      },
+      "count": 8,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16046,
+        "1": 4625,
+        "2": 2369
+      },
+      "grid_sha256": "e2f7efa7f0087fd191b86ebef34243533c1d2d49ac35a208f232a41c176ce411",
+      "live_visible": {
+        "OVERLORD": 2,
+        "LARVA": 3,
+        "LAIR": 1,
+        "EXTRACTOR": 1,
+        "ROACHWARREN": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8759,
+      "seconds": 391.027,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 16,
+        "LARVA": 3,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "count": 21,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15978,
+        "1": 4787,
+        "2": 2275
+      },
+      "grid_sha256": "0682a16cda15ecd9395dde282690af2449b6c89a63b8db5869e1edcaf095da2f",
+      "live_visible": {
+        "DRONE": 16,
+        "LARVA": 3,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8984,
+      "seconds": 401.071,
+      "player_id": 1,
+      "visible": {
+        "SPAWNINGPOOL": 1,
+        "DRONE": 18,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1,
+        "OVERLORD": 3,
+        "LARVA": 2
+      },
+      "count": 26,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15745,
+        "1": 4738,
+        "2": 2557
+      },
+      "grid_sha256": "09eecbc4ad57821ac1f02bd8448a4adca02192e250fd94bb98a1b953ea561b68",
+      "live_visible": {
+        "DRONE": 18,
+        "OVERLORD": 3,
+        "LARVA": 2,
+        "SPAWNINGPOOL": 1,
+        "ROACHWARREN": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9209,
+      "seconds": 411.116,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 13,
+        "SPAWNINGPOOL": 1,
+        "OVERLORD": 2,
+        "EXTRACTOR": 1
+      },
+      "count": 17,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15593,
+        "1": 5203,
+        "2": 2244
+      },
+      "grid_sha256": "d5558d97090e9bcae7bfb4c4a8f973c8cbb68038357ec934095e70423d18882d",
+      "live_visible": {
+        "DRONE": 13,
+        "OVERLORD": 2,
+        "SPAWNINGPOOL": 1,
+        "EXTRACTOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 9344,
+      "seconds": 417.143,
+      "player_id": 1,
+      "visible": {
+        "DRONE": 16,
+        "OVERLORD": 2
+      },
+      "count": 18,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15543,
+        "1": 4886,
+        "2": 2611
+      },
+      "grid_sha256": "e6b63fba3dfbb4bdab45228ce5ea50012f17188df2491e4e5e7eba17241e46ab",
+      "same_grid_as_live_final": true
+    }
+  ],
+  "matching_samples": 42,
+  "logged_samples": 42
+}

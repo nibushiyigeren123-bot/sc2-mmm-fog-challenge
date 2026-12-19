@@ -1,0 +1,217 @@
+{
+  "client": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "create": {
+    "local_map": {
+      "map_path": "D:\\AI\\codex沙箱\\work\\sc2-mmm-challenge\\maps\\BelShirVestigeLE.SC2Map"
+    },
+    "player_setup": [
+      {
+        "type": "Participant"
+      },
+      {
+        "type": "Computer",
+        "race": "Protoss",
+        "difficulty": "CheatInsane",
+        "ai_build": "RandomBuild"
+      }
+    ],
+    "disable_fog": false,
+    "random_seed": 156726539,
+    "realtime": false
+  },
+  "join": {
+    "race": "Terran",
+    "options": {
+      "raw": true,
+      "score": true,
+      "show_cloaked": false,
+      "raw_affects_selection": false,
+      "show_burrowed_shadows": false
+    },
+    "player_name": "Astra MMM"
+  },
+  "profile": "proxy1",
+  "game_step": 3,
+  "result": "Defeat",
+  "game_info": {
+    "map": "Bel'Shir Vestige LE (Void)",
+    "mods": [
+      "Mods/Core.SC2Mod",
+      "Mods/Liberty.SC2Mod",
+      "Mods/Swarm.SC2Mod",
+      "Mods/Void.SC2Mod",
+      "Mods/VoidMulti.SC2Mod"
+    ],
+    "players": [
+      {
+        "player_id": 1,
+        "type": "Participant",
+        "race_requested": "Terran",
+        "race_actual": "Terran"
+      },
+      {
+        "player_id": 2,
+        "type": "Computer",
+        "race_requested": "Protoss",
+        "difficulty": "CheatInsane"
+      }
+    ],
+    "player": 1
+  },
+  "player_result": [
+    {
+      "player_id": 1,
+      "result": "Defeat"
+    },
+    {
+      "player_id": 2,
+      "result": "Victory"
+    }
+  ],
+  "elapsed_real_seconds": 39.49,
+  "loop_last": 15216,
+  "game_seconds_last": 679.29,
+  "born": {
+    "COMMANDCENTER": 1,
+    "SCV": 25,
+    "SUPPLYDEPOT": 5,
+    "BARRACKS": 9,
+    "REFINERY": 2,
+    "MARINE": 80,
+    "MULE": 8,
+    "BARRACKSREACTOR": 4,
+    "BARRACKSTECHLAB": 4,
+    "FACTORY": 1,
+    "MARAUDER": 7,
+    "STARPORT": 1,
+    "ENGINEERINGBAY": 1,
+    "MEDIVAC": 8
+  },
+  "first_seen_seconds": {
+    "COMMANDCENTER": 0.0,
+    "SCV": 0.0,
+    "SUPPLYDEPOT": 19.6,
+    "BARRACKS": 41.4,
+    "REFINERY": 60.0,
+    "MARINE": 105.4,
+    "MULE": 130.4,
+    "BARRACKSREACTOR": 185.8,
+    "BARRACKSTECHLAB": 188.7,
+    "FACTORY": 213.5,
+    "MARAUDER": 266.0,
+    "STARPORT": 266.0,
+    "ENGINEERINGBAY": 286.8,
+    "MEDIVAC": 331.6
+  },
+  "actions": {
+    "spread_marine": 176,
+    "focus_fire": 511,
+    "kite": 428,
+    "spread_marauder": 10,
+    "stim": 80,
+    "escort": 85,
+    "heal_orders": 214
+  },
+  "upgrades_seconds": {
+    "16": 302.6,
+    "15": 306.7,
+    "17": 345.8,
+    "7": 457.1,
+    "11": 571.4
+  },
+  "max_visible_by_type": {
+    "ZEALOT": 7,
+    "CYBERNETICSCORE": 1,
+    "PYLON": 1,
+    "NEXUS": 1,
+    "GATEWAY": 1,
+    "ADEPT": 5,
+    "PROBE": 10,
+    "STALKER": 17,
+    "ROBOTICSFACILITY": 1,
+    "FORGE": 1,
+    "IMMORTAL": 2,
+    "SENTRY": 7,
+    "ARCHON": 6,
+    "HIGHTEMPLAR": 3,
+    "PHOTONCANNON": 1,
+    "ASSIMILATOR": 1
+  },
+  "command_failures": {
+    "386/AlreadyTargeted": 189,
+    "386/NotEnoughEnergy": 1
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start",
+      "home": [
+        114.5,
+        25.5
+      ],
+      "enemy_start": [
+        29.5,
+        134.5
+      ],
+      "scvs": 12,
+      "minerals": 50
+    },
+    {
+      "t": 133.6,
+      "event": "move_out",
+      "marines": 4,
+      "marauders": 0,
+      "medivacs": 0
+    }
+  ],
+  "replay": "20261219-194657-566146-Protoss.SC2Replay",
+  "replay_sha256": "c53a6a05f31a5bfaf8a37a6e2547c548085d2b0e1d806a95c7a662bfdbbd3d47",
+  "replay_info": {
+    "map_name": "Bel'Shir Vestige LE (Void)",
+    "local_map_path": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "player_info": [
+      {
+        "player_info": {
+          "player_id": 1,
+          "type": "Participant",
+          "race_requested": "Terran",
+          "race_actual": "Terran",
+          "player_name": "Astra MMM"
+        },
+        "player_result": {
+          "player_id": 1,
+          "result": "Defeat"
+        },
+        "player_apm": 872
+      },
+      {
+        "player_info": {
+          "player_id": 2,
+          "type": "Computer",
+          "race_requested": "Protoss",
+          "race_actual": "Protoss",
+          "difficulty": "CheatInsane",
+          "player_name": "Cheater 1 (Insane)",
+          "ai_build": "RandomBuild"
+        },
+        "player_result": {
+          "player_id": 2,
+          "result": "Victory"
+        },
+        "player_apm": 265
+      }
+    ],
+    "game_duration_loops": 15224,
+    "game_duration_seconds": 679.6903,
+    "game_version": "5.0.17.98745",
+    "data_build": 98745,
+    "base_build": 98745,
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6"
+  }
+}

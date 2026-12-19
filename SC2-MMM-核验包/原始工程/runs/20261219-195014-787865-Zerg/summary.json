@@ -1,0 +1,240 @@
+{
+  "client": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "map_sha256": "9cb078a287c76c0b55e3bc137b0e4590415231367d7c5724ab1bfd24a06a1d1e",
+  "create": {
+    "local_map": {
+      "map_path": "D:\\AI\\codex沙箱\\work\\sc2-mmm-challenge\\maps\\BelShirVestigeLE.SC2Map"
+    },
+    "player_setup": [
+      {
+        "type": "Participant"
+      },
+      {
+        "type": "Computer",
+        "race": "Zerg",
+        "difficulty": "CheatInsane",
+        "ai_build": "RandomBuild"
+      }
+    ],
+    "disable_fog": false,
+    "random_seed": 692433726,
+    "realtime": false
+  },
+  "join": {
+    "race": "Terran",
+    "options": {
+      "raw": true,
+      "score": true,
+      "show_cloaked": false,
+      "raw_affects_selection": false,
+      "show_burrowed_shadows": false
+    },
+    "player_name": "Astra MMM"
+  },
+  "profile": "rush4",
+  "game_step": 3,
+  "result": "Defeat",
+  "game_info": {
+    "map": "Bel'Shir Vestige LE (Void)",
+    "mods": [
+      "Mods/Core.SC2Mod",
+      "Mods/Liberty.SC2Mod",
+      "Mods/Swarm.SC2Mod",
+      "Mods/Void.SC2Mod",
+      "Mods/VoidMulti.SC2Mod"
+    ],
+    "players": [
+      {
+        "player_id": 1,
+        "type": "Participant",
+        "race_requested": "Terran",
+        "race_actual": "Terran"
+      },
+      {
+        "player_id": 2,
+        "type": "Computer",
+        "race_requested": "Zerg",
+        "difficulty": "CheatInsane"
+      }
+    ],
+    "player": 1
+  },
+  "player_result": [
+    {
+      "player_id": 1,
+      "result": "Defeat"
+    },
+    {
+      "player_id": 2,
+      "result": "Victory"
+    }
+  ],
+  "elapsed_real_seconds": 49.87,
+  "loop_last": 14801,
+  "game_seconds_last": 660.76,
+  "born": {
+    "SCV": 26,
+    "COMMANDCENTER": 1,
+    "SUPPLYDEPOT": 8,
+    "BARRACKS": 5,
+    "REFINERY": 2,
+    "BARRACKSREACTOR": 2,
+    "MULE": 8,
+    "MARINE": 82,
+    "BARRACKSTECHLAB": 3,
+    "FACTORY": 1,
+    "MARAUDER": 9,
+    "ENGINEERINGBAY": 1,
+    "STARPORT": 1,
+    "MEDIVAC": 5
+  },
+  "first_seen_seconds": {
+    "SCV": 0.0,
+    "COMMANDCENTER": 0.0,
+    "SUPPLYDEPOT": 19.3,
+    "BARRACKS": 42.9,
+    "REFINERY": 44.3,
+    "BARRACKSREACTOR": 89.6,
+    "MULE": 117.5,
+    "MARINE": 143.2,
+    "BARRACKSTECHLAB": 175.0,
+    "FACTORY": 195.7,
+    "MARAUDER": 213.9,
+    "ENGINEERINGBAY": 240.4,
+    "STARPORT": 244.3,
+    "MEDIVAC": 314.3
+  },
+  "actions": {
+    "escort": 189,
+    "stim": 132,
+    "spread_marauder": 127,
+    "heal_orders": 509,
+    "focus_fire": 1041,
+    "spread_marine": 756,
+    "kite": 289,
+    "focus_structure": 11,
+    "resume_building": 7
+  },
+  "upgrades_seconds": {
+    "15": 292.5,
+    "17": 335.4,
+    "16": 341.4,
+    "7": 495.8,
+    "11": 610.3
+  },
+  "max_visible_by_type": {
+    "ROACH": 14,
+    "ZERGLING": 11,
+    "HYDRALISK": 14,
+    "BANELINGCOCOON": 2,
+    "RAVAGERCOCOON": 2,
+    "OVERLORD": 7,
+    "QUEEN": 2,
+    "HATCHERY": 1,
+    "RAVAGER": 4,
+    "DRONE": 19,
+    "INFESTATIONPIT": 1,
+    "EVOLUTIONCHAMBER": 2,
+    "SPAWNINGPOOL": 1,
+    "ROACHWARREN": 1,
+    "BANELING": 6,
+    "HYDRALISKDEN": 1,
+    "OVERSEER": 3,
+    "CHANGELING": 1,
+    "CHANGELINGMARINESHIELD": 3,
+    "INFESTOR": 5,
+    "ZERGLINGBURROWED": 1,
+    "BANELINGBURROWED": 1,
+    "LURKERMP": 1,
+    "LURKERMPBURROWED": 1,
+    "HYDRALISKBURROWED": 1,
+    "ROACHBURROWED": 1,
+    "SPORECRAWLER": 1,
+    "OVERLORDTRANSPORT": 3,
+    "DRONEBURROWED": 5,
+    "EGG": 2,
+    "VIPER": 2,
+    "QUEENBURROWED": 1,
+    "SPINECRAWLER": 1,
+    "SPIRE": 1,
+    "HIVE": 1,
+    "EXTRACTOR": 1,
+    "LARVA": 1
+  },
+  "command_failures": {
+    "560/NotSupported": 1,
+    "386/AlreadyTargeted": 435
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "event": "start",
+      "home": [
+        29.5,
+        134.5
+      ],
+      "enemy_start": [
+        114.5,
+        25.5
+      ],
+      "scvs": 12,
+      "minerals": 50
+    },
+    {
+      "t": 314.3,
+      "event": "move_out",
+      "marines": 23,
+      "marauders": 3,
+      "medivacs": 1
+    }
+  ],
+  "replay": "20261219-195014-787865-Zerg.SC2Replay",
+  "replay_sha256": "b49ee3fb8d36512c05a00fb9ff7cf039d83d295e7685137efabf9b5f85cdc50d",
+  "replay_info": {
+    "map_name": "Bel'Shir Vestige LE (Void)",
+    "local_map_path": "D:/AI/codex沙箱/work/sc2-mmm-challenge/maps/BelShirVestigeLE.SC2Map",
+    "player_info": [
+      {
+        "player_info": {
+          "player_id": 1,
+          "type": "Participant",
+          "race_requested": "Terran",
+          "race_actual": "Terran",
+          "player_name": "Astra MMM"
+        },
+        "player_result": {
+          "player_id": 1,
+          "result": "Defeat"
+        },
+        "player_apm": 1471
+      },
+      {
+        "player_info": {
+          "player_id": 2,
+          "type": "Computer",
+          "race_requested": "Zerg",
+          "race_actual": "Zerg",
+          "difficulty": "CheatInsane",
+          "player_name": "Cheater 1 (Insane)",
+          "ai_build": "RandomBuild"
+        },
+        "player_result": {
+          "player_id": 2,
+          "result": "Victory"
+        },
+        "player_apm": 355
+      }
+    ],
+    "game_duration_loops": 14809,
+    "game_duration_seconds": 661.16223,
+    "game_version": "5.0.17.98745",
+    "data_build": 98745,
+    "base_build": 98745,
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6"
+  }
+}

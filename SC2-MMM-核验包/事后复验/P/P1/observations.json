@@ -1,0 +1,994 @@
+{
+  "race": "P",
+  "source": "20261219-195204-481714-Protoss.SC2Replay",
+  "sha256": "6f5bac10cd58bb367b5d35e33852fa161bd26840b137e8fc2673fb4ac5b5e0d9",
+  "observed_player_id": 1,
+  "disable_fog": false,
+  "version": {
+    "game_version": "5.0.17.98745",
+    "data_version": "7360F2797C4A59583C27507DFCCC48C6",
+    "data_build": 98745,
+    "base_build": 98745
+  },
+  "opening": {
+    "t": 0.0,
+    "event": "start",
+    "home": [
+      114.5,
+      25.5
+    ],
+    "enemy_start": [
+      29.5,
+      134.5
+    ],
+    "scvs": 12,
+    "minerals": 50
+  },
+  "battle_loop": 4039,
+  "recorded_end_loop": 8338,
+  "records": [
+    {
+      "loop": 0,
+      "seconds": 0.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22594,
+        "2": 446
+      },
+      "grid_sha256": "5bf324d84d98801e1783710720d3d2f0096ae32aad1cbe6228253b54c1d09102",
+      "live_visible": {},
+      "same_as_live": true,
+      "camera": [
+        29.5,
+        134.5,
+        32
+      ]
+    },
+    {
+      "loop": 224,
+      "seconds": 10.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 22315,
+        "1": 42,
+        "2": 683
+      },
+      "grid_sha256": "5b55dd75dbebafe958d14922b117f13bf1f772d5a172ea9cc777a3bd51ca1a27",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 448,
+      "seconds": 20.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 21639,
+        "2": 852,
+        "1": 549
+      },
+      "grid_sha256": "191c2057d6fa838924eadd7d4d455c4e9bb026c13991c42d34ac3b26b160a835",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 672,
+      "seconds": 30.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19917,
+        "2": 2277,
+        "1": 846
+      },
+      "grid_sha256": "f071d5a0702ecf392a7a4452057ad861d98e6692e918e5a4d6135aec5f4f6fe4",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 896,
+      "seconds": 40.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19735,
+        "2": 1155,
+        "1": 2150
+      },
+      "grid_sha256": "33c5d16d959fb9bd955bc201a8fb91c62475699db42a1a5d5e97d910426fc8a3",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1120,
+      "seconds": 50.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 19365,
+        "1": 2631,
+        "2": 1044
+      },
+      "grid_sha256": "a25305c9349c8799d540e8a0c20c156c9a1ee8d33b9e91bf3c574f46c6e6209f",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1344,
+      "seconds": 60.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18462,
+        "1": 3545,
+        "2": 1033
+      },
+      "grid_sha256": "d82b519cb6204e124bfffa5c76b9c45e4ba5599dbea66714a26a135973049a11",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1568,
+      "seconds": 70.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18404,
+        "2": 865,
+        "1": 3771
+      },
+      "grid_sha256": "9f81391d6e0964473d38c90286c384a8b7fae0231eac79cae6c3739ded3653a0",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 1792,
+      "seconds": 80.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18396,
+        "2": 897,
+        "1": 3747
+      },
+      "grid_sha256": "f41a4592b384dffbfeb5df3f01c7b6c14daceb53b96839096a6a9aa4eaca9584",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2016,
+      "seconds": 90.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18385,
+        "2": 946,
+        "1": 3709
+      },
+      "grid_sha256": "59de9f833fcd85097c55a20721f943a471dbd1282f1ef20fe049433203dff4f7",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2240,
+      "seconds": 100.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18380,
+        "1": 3584,
+        "2": 1076
+      },
+      "grid_sha256": "f6974da249498cfa5c0c6d9a7d050e692e7289ae1f36c305a13fb89bdcb06084",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2464,
+      "seconds": 110.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 18310,
+        "2": 1489,
+        "1": 3241
+      },
+      "grid_sha256": "4a494de9b1a2317005d3ee5508c227ac68c334e73d5ec64f6677c5533a095b2e",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2688,
+      "seconds": 120.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17927,
+        "2": 1406,
+        "1": 3707
+      },
+      "grid_sha256": "ad75e2538732810c4d9fa3a8e71314e5eb3dd83ddfd3d566e246115359227b5b",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 2912,
+      "seconds": 130.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17881,
+        "2": 1108,
+        "1": 4051
+      },
+      "grid_sha256": "2383bf5683ae8ca2ea5ada40bc95b8c042427df32be6d37b3bc435f31a424d12",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3136,
+      "seconds": 140.0,
+      "player_id": 1,
+      "visible": {},
+      "count": 0,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17544,
+        "2": 1384,
+        "1": 4112
+      },
+      "grid_sha256": "e7df054960c7c5b2cd7947d12c28c57bd82a0e4db47dbc09ad21af9149a14bef",
+      "live_visible": {},
+      "same_as_live": true
+    },
+    {
+      "loop": 3362,
+      "seconds": 150.089,
+      "player_id": 1,
+      "visible": {
+        "ZEALOT": 1
+      },
+      "count": 1,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17200,
+        "2": 1575,
+        "1": 4265
+      },
+      "grid_sha256": "39b8a5df19b0b2ae01994281b51e5ec90f92bae248e3cd053e86d18ef08aeefb",
+      "live_visible": {
+        "ZEALOT": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 3588,
+      "seconds": 160.179,
+      "player_id": 1,
+      "visible": {
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 17091,
+        "2": 1687,
+        "1": 4262
+      },
+      "grid_sha256": "63e14f0f05d85f9eebbe5b915bc13b17b747cb76c513c1cd6de8c61d1b7ee5ad",
+      "live_visible": {
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 3814,
+      "seconds": 170.268,
+      "player_id": 1,
+      "visible": {
+        "CYBERNETICSCORE": 1,
+        "ADEPT": 2,
+        "PYLON": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16996,
+        "2": 1559,
+        "1": 4485
+      },
+      "grid_sha256": "d470b60dcabef4a12f8528341237859fe5f8c63fec6b3a2833626eb71017987c",
+      "live_visible": {
+        "ADEPT": 2,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4039,
+      "seconds": 180.312,
+      "player_id": 1,
+      "visible": {
+        "ADEPT": 1,
+        "PROBE": 9,
+        "NEXUS": 1,
+        "PYLON": 1,
+        "GATEWAY": 1,
+        "CYBERNETICSCORE": 1
+      },
+      "count": 14,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16906,
+        "2": 1716,
+        "1": 4418
+      },
+      "grid_sha256": "a8207df8120aed214fb624476e8f01ba8815394fe4516d8a20539979327c150a",
+      "live_visible": {
+        "ADEPT": 1,
+        "PROBE": 9,
+        "NEXUS": 1,
+        "PYLON": 1,
+        "GATEWAY": 1,
+        "CYBERNETICSCORE": 1
+      },
+      "same_as_live": true,
+      "camera": [
+        40,
+        130,
+        32
+      ]
+    },
+    {
+      "loop": 4264,
+      "seconds": 190.357,
+      "player_id": 1,
+      "visible": {
+        "PROBE": 5,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16882,
+        "2": 1569,
+        "1": 4589
+      },
+      "grid_sha256": "2ed9f6cf1e98afa1ac3a6125fa393bce7a239b1fdcbd81384fa3cd872eda8101",
+      "live_visible": {
+        "PROBE": 5,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4489,
+      "seconds": 200.402,
+      "player_id": 1,
+      "visible": {
+        "PYLON": 1,
+        "ADEPT": 1,
+        "CYBERNETICSCORE": 1,
+        "PROBE": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16835,
+        "2": 1753,
+        "1": 4452
+      },
+      "grid_sha256": "8a4688907ad2eac8db6a2857640c194c5ca471f4b782a7b004508d93baadb076",
+      "live_visible": {
+        "ADEPT": 1,
+        "PROBE": 1,
+        "PYLON": 1,
+        "CYBERNETICSCORE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4714,
+      "seconds": 210.446,
+      "player_id": 1,
+      "visible": {
+        "PROBE": 7,
+        "CYBERNETICSCORE": 1,
+        "ADEPT": 1,
+        "PYLON": 1
+      },
+      "count": 10,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16807,
+        "2": 1787,
+        "1": 4446
+      },
+      "grid_sha256": "49981ea5c682c07248590cace8ceb5546adbe5c00823ad12fc108195eadb35d6",
+      "live_visible": {
+        "PROBE": 7,
+        "ADEPT": 1,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 4939,
+      "seconds": 220.491,
+      "player_id": 1,
+      "visible": {
+        "PROBE": 5,
+        "PYLON": 1,
+        "ADEPT": 2,
+        "CYBERNETICSCORE": 1
+      },
+      "count": 9,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16740,
+        "2": 2024,
+        "1": 4276
+      },
+      "grid_sha256": "a14671c9dae1d11a052ffcc996ed885c1350a9274e0c9678022ff5ed2241c86d",
+      "live_visible": {
+        "PROBE": 5,
+        "ADEPT": 2,
+        "PYLON": 1,
+        "CYBERNETICSCORE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5164,
+      "seconds": 230.536,
+      "player_id": 1,
+      "visible": {
+        "CYBERNETICSCORE": 1,
+        "ASSIMILATOR": 1,
+        "ZEALOT": 1,
+        "NEXUS": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16627,
+        "2": 1842,
+        "1": 4571
+      },
+      "grid_sha256": "1b944cc65f39442c359109ca35c5e6bd9b484d72838b0153cab4745b267ca6f8",
+      "live_visible": {
+        "ZEALOT": 1,
+        "CYBERNETICSCORE": 1,
+        "ASSIMILATOR": 1,
+        "NEXUS": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5389,
+      "seconds": 240.58,
+      "player_id": 1,
+      "visible": {
+        "ZEALOT": 1,
+        "PROBE": 3,
+        "GATEWAY": 1,
+        "NEXUS": 1,
+        "ASSIMILATOR": 1,
+        "PYLON": 1
+      },
+      "count": 8,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16596,
+        "2": 2004,
+        "1": 4440
+      },
+      "grid_sha256": "9f24cb4597ea37b04aa1521f89cb538bb61e7d002229569295b2a2c49c9e8949",
+      "live_visible": {
+        "ZEALOT": 1,
+        "PROBE": 3,
+        "GATEWAY": 1,
+        "NEXUS": 1,
+        "ASSIMILATOR": 1,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5614,
+      "seconds": 250.625,
+      "player_id": 1,
+      "visible": {
+        "STALKER": 1,
+        "PYLON": 1,
+        "ASSIMILATOR": 1,
+        "NEXUS": 1,
+        "ZEALOT": 1,
+        "WARPGATE": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16567,
+        "2": 1687,
+        "1": 4786
+      },
+      "grid_sha256": "8522a619581d1b810f49c22c3d8d50ce26517aedee8f1e23c19a07ce9b4c0f51",
+      "live_visible": {
+        "STALKER": 1,
+        "ZEALOT": 1,
+        "PYLON": 1,
+        "ASSIMILATOR": 1,
+        "NEXUS": 1,
+        "WARPGATE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 5844,
+      "seconds": 260.893,
+      "player_id": 1,
+      "visible": {
+        "ASSIMILATOR": 1,
+        "WARPGATE": 1,
+        "NEXUS": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16543,
+        "2": 2003,
+        "1": 4494
+      },
+      "grid_sha256": "d63a71f38e60311193e2c8a854877c51fed4d530a389c8de587d60f2b93db19a",
+      "live_visible": {
+        "ASSIMILATOR": 1,
+        "WARPGATE": 1,
+        "NEXUS": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6068,
+      "seconds": 270.893,
+      "player_id": 1,
+      "visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1,
+        "WARPGATE": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16537,
+        "2": 2206,
+        "1": 4297
+      },
+      "grid_sha256": "f06bda52dfdedd8a9b1ab4f3b031bd213b24a81cfc842ec1b88eceafb56bbeb6",
+      "live_visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1,
+        "WARPGATE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6292,
+      "seconds": 280.893,
+      "player_id": 1,
+      "visible": {
+        "ASSIMILATOR": 1,
+        "NEXUS": 1,
+        "WARPGATE": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16501,
+        "2": 1999,
+        "1": 4540
+      },
+      "grid_sha256": "5685da29722454387b7003c2779af855e2114a8c01f57f714b4ca1560e8edaf4",
+      "live_visible": {
+        "ASSIMILATOR": 1,
+        "NEXUS": 1,
+        "WARPGATE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6516,
+      "seconds": 290.893,
+      "player_id": 1,
+      "visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16417,
+        "2": 2069,
+        "1": 4554
+      },
+      "grid_sha256": "61ae4f323c151f688ba4d3e941d7163cb6b496921b95cc72b76a511438ff241f",
+      "live_visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6740,
+      "seconds": 300.893,
+      "player_id": 1,
+      "visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16328,
+        "2": 2100,
+        "1": 4612
+      },
+      "grid_sha256": "e431a4b5f48b64e1cb61c0f9e8ebb7de2489954fe6bfefc0d4879449b8837981",
+      "live_visible": {
+        "NEXUS": 1,
+        "ASSIMILATOR": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 6965,
+      "seconds": 310.938,
+      "player_id": 1,
+      "visible": {
+        "ASSIMILATOR": 2,
+        "PROBE": 10,
+        "PYLON": 4
+      },
+      "count": 16,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16249,
+        "2": 2081,
+        "1": 4710
+      },
+      "grid_sha256": "b4de4246a560500757dc8ca1cf0c8e64c544abdadb29118b92396e603e07a49c",
+      "live_visible": {
+        "PROBE": 10,
+        "ASSIMILATOR": 2,
+        "PYLON": 4
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7190,
+      "seconds": 320.982,
+      "player_id": 1,
+      "visible": {
+        "CYBERNETICSCORE": 1,
+        "PYLON": 5,
+        "ASSIMILATOR": 2,
+        "WARPGATE": 1,
+        "PROBE": 2,
+        "ROBOTICSFACILITY": 1
+      },
+      "count": 12,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16200,
+        "2": 2028,
+        "1": 4812
+      },
+      "grid_sha256": "4c9833646f3cc95b456fa0c2cc199b08e939ea728ce8558f040eef14470a55ff",
+      "live_visible": {
+        "PROBE": 2,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 5,
+        "ASSIMILATOR": 2,
+        "WARPGATE": 1,
+        "ROBOTICSFACILITY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7414,
+      "seconds": 330.982,
+      "player_id": 1,
+      "visible": {
+        "PYLON": 4,
+        "CYBERNETICSCORE": 1,
+        "ROBOTICSFACILITY": 1,
+        "WARPGATE": 1
+      },
+      "count": 7,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16146,
+        "2": 1875,
+        "1": 5019
+      },
+      "grid_sha256": "9d13f4eb97877ff652b36f111b2e8aa615f163ca2840a8e0ed5ef1b526aa71c5",
+      "live_visible": {
+        "PYLON": 4,
+        "CYBERNETICSCORE": 1,
+        "ROBOTICSFACILITY": 1,
+        "WARPGATE": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7642,
+      "seconds": 341.161,
+      "player_id": 1,
+      "visible": {
+        "PYLON": 3,
+        "CYBERNETICSCORE": 1,
+        "WARPGATE": 1,
+        "ROBOTICSFACILITY": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16083,
+        "2": 2364,
+        "1": 4593
+      },
+      "grid_sha256": "20a66990a085034cd276b4326548f501a3169e1f836be1574d6690283723c5a8",
+      "live_visible": {
+        "PYLON": 3,
+        "CYBERNETICSCORE": 1,
+        "WARPGATE": 1,
+        "ROBOTICSFACILITY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 7866,
+      "seconds": 351.161,
+      "player_id": 1,
+      "visible": {
+        "WARPGATE": 1,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 3,
+        "ROBOTICSFACILITY": 1
+      },
+      "count": 6,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16062,
+        "2": 2281,
+        "1": 4697
+      },
+      "grid_sha256": "fec749052652a41907da9057436d8701fe3b763834345e4380907ae7d7a3e6be",
+      "live_visible": {
+        "WARPGATE": 1,
+        "CYBERNETICSCORE": 1,
+        "PYLON": 3,
+        "ROBOTICSFACILITY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8090,
+      "seconds": 361.161,
+      "player_id": 1,
+      "visible": {
+        "CYBERNETICSCORE": 1,
+        "PYLON": 2,
+        "ROBOTICSFACILITY": 1
+      },
+      "count": 4,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 16048,
+        "2": 2163,
+        "1": 4829
+      },
+      "grid_sha256": "0043cdfc2ceb244615e8bb8fe2508c6f7c18e8055d53e31326c8f25559012700",
+      "live_visible": {
+        "CYBERNETICSCORE": 1,
+        "PYLON": 2,
+        "ROBOTICSFACILITY": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8314,
+      "seconds": 371.161,
+      "player_id": 1,
+      "visible": {
+        "PROBE": 2,
+        "PYLON": 1
+      },
+      "count": 3,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15915,
+        "2": 2391,
+        "1": 4734
+      },
+      "grid_sha256": "c1d66018232d3860e223928eece5b81233e7c902b1b3669555b387175e007f67",
+      "live_visible": {
+        "PROBE": 2,
+        "PYLON": 1
+      },
+      "same_as_live": true
+    },
+    {
+      "loop": 8338,
+      "seconds": 372.232,
+      "player_id": 1,
+      "visible": {
+        "PROBE": 2
+      },
+      "count": 2,
+      "grid_size": [
+        144,
+        160
+      ],
+      "grid_counts": {
+        "0": 15913,
+        "2": 2414,
+        "1": 4713
+      },
+      "grid_sha256": "2f3982e90fabf4b17681738ae82c3da94146033a2e78574b09f3e0ceec692bff",
+      "same_grid_as_live_final": true
+    }
+  ],
+  "matching_samples": 38,
+  "logged_samples": 38
+}
